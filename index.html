@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>(function(){try{var p=new URLSearchParams(location.search).get('lang'),s=localStorage.getItem('site-language'),l=(p==='en'||p==='zh')?p:(s==='en'||s==='zh')?s:'zh';if(l==='en'){document.documentElement.dataset.lang='en';document.documentElement.lang='en';}}catch(e){}})();</script>
+  <title>施昊哲 · 复旦大学物理学系</title>
+  <meta name="description" content="施昊哲，复旦大学物理学系博士研究生，师从龚新高院士。研究兴趣包括面向电子结构哈密顿量的图神经网络、超导与强关联体系、开放量子系统，以及 Physics AI。" id="meta-description">
+  <meta name="author" content="Haozhe Shi">
+  <meta name="theme-color" content="#f4f1e8">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://de-sitter.github.io/">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Haozhe Shi">
+  <meta property="og:url" content="https://de-sitter.github.io/">
+  <meta property="og:title" content="Haozhe Shi — Physics × AI at Fudan University" id="og-title">
+  <meta property="og:description" content="Ph.D. student in Physics at Fudan University, working at the intersection of theoretical and computational physics and artificial intelligence." id="og-description">
+  <meta property="og:image" content="https://de-sitter.github.io/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_CN" id="og-locale">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Haozhe Shi — Physics × AI at Fudan University">
+  <meta name="twitter:description" content="Ph.D. student in Physics at Fudan University, working at the intersection of theoretical and computational physics and artificial intelligence.">
+  <meta name="twitter:image" content="https://de-sitter.github.io/assets/img/og-image.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Haozhe Shi","alternateName":"施昊哲","url":"https://de-sitter.github.io/","image":"https://de-sitter.github.io/assets/img/avatar.jpg","description":"Haozhe Shi is a Ph.D. student in the Department of Physics at Fudan University, advised by Prof. Xin-Gao Gong. His research spans graph neural networks for electronic-structure Hamiltonians, superconductivity and strongly correlated systems, open quantum systems, and Physics AI.","jobTitle":"Ph.D. Student in Physics","affiliation":{"@type":"CollegeOrUniversity","name":"Fudan University"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Fudan University"},"email":"mailto:haozheshi869@gmail.com","sameAs":["https://github.com/de-Sitter","https://orcid.org/0009-0004-8513-8910"],"knowsAbout":["Theoretical physics","Computational physics","Electronic structure","Graph neural networks","Superconductivity","Open quantum systems","AI for Science"]}</script>
+  <link rel="preload" href="assets/fonts/newsreader-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/manrope-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="application/json" id="site-meta">{"zh": {"title": "施昊哲 · 复旦大学物理学系", "description": "施昊哲，复旦大学物理学系博士研究生，师从龚新高院士。研究兴趣包括面向电子结构哈密顿量的图神经网络、超导与强关联体系、开放量子系统，以及 Physics AI。"}, "en": {"title": "Haozhe Shi · Department of Physics, Fudan University", "description": "Haozhe Shi is a Ph.D. student in the Department of Physics at Fudan University, advised by Prof. Xin-Gao Gong. His research spans graph neural networks for electronic-structure Hamiltonians, superconductivity and strongly correlated systems, open quantum systems, and Physics AI."}}</script>
+</head>
+<body id="top">
+  <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><symbol id="icon-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></symbol><symbol id="icon-arrow-down" viewBox="0 0 24 24"><path d="M12 4v15"/><path d="m6 13 6 6 6-6"/></symbol><symbol id="icon-arrow-up" viewBox="0 0 24 24"><path d="M12 20V4"/><path d="m6 10 6-6 6 6"/></symbol><symbol id="icon-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7.5 8 5.7 8-5.7"/></symbol><symbol id="icon-code" viewBox="0 0 24 24"><path d="m8 6-6 6 6 6"/><path d="m16 6 6 6-6 6"/></symbol><symbol id="icon-id-card" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><circle cx="8.5" cy="11" r="1.8"/><path d="M5.8 16c.5-1.6 1.5-2.3 2.7-2.3s2.2.7 2.7 2.3"/><path d="M14 10h4"/><path d="M14 14h3"/></symbol><symbol id="icon-graduation" viewBox="0 0 24 24"><path d="m2.5 9.5 9.5-5 9.5 5-9.5 5z"/><path d="M6.5 11.8V16c2.2 2.2 8.8 2.2 11 0v-4.2"/><path d="M21.5 9.5V15"/></symbol><symbol id="icon-atom" viewBox="0 0 24 24"><circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/><ellipse cx="12" cy="12" rx="9.5" ry="4.2"/><ellipse cx="12" cy="12" rx="9.5" ry="4.2" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="4.2" transform="rotate(120 12 12)"/></symbol><symbol id="icon-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H13v15h4.5a2.5 2.5 0 0 1 2.5 2.5z"/></symbol><symbol id="icon-network" viewBox="0 0 24 24"><circle cx="5" cy="12" r="2.2"/><circle cx="19" cy="5" r="2.2"/><circle cx="19" cy="19" r="2.2"/><circle cx="12" cy="12" r="2.2"/><path d="m7 11.2 3-1.1M14 11.4l3.2-4.6M14 12.8l3 4.6"/></symbol><symbol id="icon-pulse" viewBox="0 0 24 24"><path d="M2 12h4.2l2.4-6.5 5 13 2.4-6.5H22"/></symbol><symbol id="icon-waves" viewBox="0 0 24 24"><path d="M2.5 8.5c2.6-2.6 4.4-2.6 7 0s4.4 2.6 7 0 4.4-2.6 5-1.5"/><path d="M2.5 14c2.6-2.6 4.4-2.6 7 0s4.4 2.6 7 0 4.4-2.6 5-1.5"/></symbol><symbol id="icon-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5.3"/><path d="m8.8 13.4-1.4 7.1 4.6-2.2 4.6 2.2-1.4-7.1"/><path d="m10.2 9 1.2 1.2 2.4-2.6"/></symbol><symbol id="icon-sparkles" viewBox="0 0 24 24"><path d="m12 3 1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="m19 16 .7 2.3L22 19l-2.3.7L19 22l-.7-2.3L16 19l2.3-.7z"/></symbol><symbol id="icon-flask" viewBox="0 0 24 24"><path d="M9 3h6"/><path d="M10 3v6L4.8 18.5A2 2 0 0 0 6.6 21h10.8a2 2 0 0 0 1.8-2.5L14 9V3"/><path d="M7.5 15h9"/></symbol><symbol id="icon-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol><symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol><symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol><symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol><symbol id="icon-map-pin" viewBox="0 0 24 24"><path d="M12 21s7-5.3 7-11a7 7 0 1 0-14 0c0 5.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol><symbol id="icon-file-text" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 16h5"/></symbol><symbol id="icon-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15" r="1" fill="currentColor" stroke="none"/></symbol></svg>
+  
+<a class="skip-link" href="#main"><span class="lang-zh" lang="zh-CN">跳到主要内容</span><span class="lang-en" lang="en">Skip to main content</span></a>
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top">
+      <svg class="brand-svg" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="12.5"/><ellipse cx="20" cy="20" rx="18" ry="6.4" transform="rotate(-28 20 20)"/><circle class="brand-core" cx="20" cy="20" r="2.7"/><circle class="brand-sat" cx="34.6" cy="11.5" r="1.6"/></svg>
+      <span class="brand-text"><span class="lang-zh" lang="zh-CN">施昊哲</span><span class="lang-en" lang="en">Haozhe Shi</span></span>
+    </a>
+    <nav class="primary-nav" id="primary-nav" aria-label="主导航" data-aria-zh="主导航" data-aria-en="Primary navigation">
+      <a href="#research" data-nav="research"><span class="lang-zh" lang="zh-CN">研究</span><span class="lang-en" lang="en">Research</span></a><a href="#publications" data-nav="publications"><span class="lang-zh" lang="zh-CN">论文</span><span class="lang-en" lang="en">Publications</span></a><a href="#projects" data-nav="projects"><span class="lang-zh" lang="zh-CN">项目</span><span class="lang-en" lang="en">Projects</span></a><a href="#honors" data-nav="honors"><span class="lang-zh" lang="zh-CN">荣誉</span><span class="lang-en" lang="en">Honors</span></a><a href="#contact" data-nav="contact"><span class="lang-zh" lang="zh-CN">联系</span><span class="lang-en" lang="en">Contact</span></a>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-toggle" role="group" aria-label="语言" data-aria-zh="语言" data-aria-en="Language">
+        <button type="button" data-set-lang="zh" aria-label="中文" aria-pressed="true">中</button>
+        <button type="button" data-set-lang="en" aria-label="English" aria-pressed="false">EN</button>
+      </div>
+      <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="导航菜单" data-aria-zh="导航菜单" data-aria-en="Navigation menu">
+        <span class="menu-icon menu-open"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-menu"></use></svg></span>
+        <span class="menu-icon menu-close"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-close"></use></svg></span>
+      </button>
+    </div>
+  </div>
+</header>
+  <main id="main">
+    
+<section class="hero" id="hero" aria-labelledby="hero-title">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span class="lang-zh" lang="zh-CN">复旦大学物理学系 · 博士研究生</span><span class="lang-en" lang="en">Ph.D. Student · Department of Physics, Fudan University</span></p>
+      <h1 class="hero-title" id="hero-title">
+        <span class="hero-name lang-zh" lang="zh-CN">施昊哲</span>
+        <span class="hero-name lang-en" lang="en">Haozhe Shi</span>
+      </h1>
+      <p class="hero-latin"><span class="lang-zh" lang="zh-CN">Haozhe Shi</span><span class="lang-en" lang="en">施昊哲</span></p>
+      <p class="hero-role"><span class="lang-zh" lang="zh-CN">理论物理 · 计算物理 · AI for Science</span><span class="lang-en" lang="en">Theoretical physics · AI for Science</span></p>
+      <p class="hero-lead"><span class="lang-zh" lang="zh-CN">我在复旦大学物理学系攻读博士学位，师从龚新高院士，研究兴趣横跨电子结构、超导与强关联体系、开放量子系统，以及面向物理的机器学习。希望以物理学的结构洞察与人工智能的方法，共同推进 Physics AI 的新范式。</span><span class="lang-en" lang="en">I am a Ph.D. student in the Department of Physics at Fudan University, advised by Prof. Xin-Gao Gong. My interests span electronic structure, superconductivity and strongly correlated systems, open quantum systems, and machine learning for physics—bringing the structural insight of physics together with AI to explore a new paradigm of Physics AI.</span></p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#research"><span class="lang-zh" lang="zh-CN">探索研究</span><span class="lang-en" lang="en">Explore research</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-down"></use></svg></a>
+        <a class="btn btn-ghost" href="mailto:haozheshi869@gmail.com"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-mail"></use></svg><span class="lang-zh" lang="zh-CN">写封邮件</span><span class="lang-en" lang="en">Send an email</span></a>
+      </div>
+      <div class="hero-socials">
+        <a class="text-link" href="https://github.com/de-Sitter" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-code"></use></svg><span>GitHub</span><span class="sr-only"><span class="lang-zh" lang="zh-CN">在新标签页打开</span><span class="lang-en" lang="en">Opens in a new tab</span></span></a>
+        <a class="text-link" href="https://orcid.org/0009-0004-8513-8910" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-id-card"></use></svg><span>ORCID</span><span class="sr-only"><span class="lang-zh" lang="zh-CN">在新标签页打开</span><span class="lang-en" lang="en">Opens in a new tab</span></span></a>
+      </div>
+    </div>
+    <div class="hero-figure">
+      <figure class="figure-card">
+        <div class="figure-top"><span>FIG. 01</span><span>PHYSICS × AI</span></div>
+        <div class="orbit-stage">
+          
+<svg class="orbits" viewBox="0 0 440 400" aria-hidden="true" focusable="false">
+  <g class="orbit-group orbit-slow">
+    <circle cx="220" cy="200" r="178"/>
+    <ellipse cx="220" cy="200" rx="206" ry="86" transform="rotate(-24 220 200)"/>
+    <ellipse class="orbit-dash" cx="220" cy="200" rx="190" ry="118" transform="rotate(54 220 200)"/>
+    <ellipse class="orbit-accent" cx="220" cy="200" rx="150" ry="194" transform="rotate(14 220 200)"/>
+    <circle class="orbit-dot" cx="405" cy="190" r="4.2"/>
+    <circle class="orbit-dot orbit-dot-teal" cx="92" cy="322" r="3.3"/>
+    <circle class="orbit-dot orbit-dot-hollow" cx="322" cy="50" r="4.5"/>
+  </g>
+  <g class="orbit-group orbit-reverse">
+    <circle class="orbit-dash" cx="220" cy="200" r="128"/>
+    <circle class="orbit-dot orbit-dot-teal" cx="348" cy="200" r="3"/>
+  </g>
+  <g class="orbit-cross" aria-hidden="true">
+    <path d="M220 12v18M220 370v18M32 200h18M390 200h18"/>
+  </g>
+</svg>
+          <div class="avatar-ring">
+            <img src="assets/img/avatar.jpg" width="460" height="460" alt="Haozhe Shi 的 GitHub 头像：深蓝色星空与旋涡" data-alt-zh="Haozhe Shi 的 GitHub 头像：深蓝色星空与旋涡" data-alt-en="Haozhe Shi&#x27;s GitHub avatar: a swirling blue vortex in a star field" loading="eager" decoding="async" fetchpriority="high">
+          </div>
+          <span class="figure-chip chip-1"><span class="chip-dot" aria-hidden="true"></span><span class="lang-zh" lang="zh-CN">电子结构</span><span class="lang-en" lang="en">Electronic structure</span></span><span class="figure-chip chip-2"><span class="chip-dot" aria-hidden="true"></span><span class="lang-zh" lang="zh-CN">开放量子系统</span><span class="lang-en" lang="en">Open quantum systems</span></span><span class="figure-chip chip-3"><span class="chip-dot" aria-hidden="true"></span><span class="lang-zh" lang="zh-CN">AI for Science</span><span class="lang-en" lang="en">AI for Science</span></span>
+        </div>
+        <figcaption class="figure-caption"><span class="lang-zh" lang="zh-CN">从量子物质到机器学习的研究视野。</span><span class="lang-en" lang="en">A research horizon from quantum matter to machine learning.</span></figcaption>
+        <div class="figure-bottom"><span>de-Sitter</span><span>Shanghai · 31.30°N</span></div>
+      </figure>
+    </div>
+  </div>
+  <div class="container facts-wrap">
+    <dl class="facts">
+      
+<div class="fact">
+  <dt>
+    <span class="fact-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-graduation"></use></svg></span>
+    <span class="fact-label"><span class="lang-zh" lang="zh-CN">当前</span><span class="lang-en" lang="en">Now</span></span>
+  </dt>
+  <dd><span class="lang-zh" lang="zh-CN">复旦大学物理学系<br>博士研究生（2026 级）</span><span class="lang-en" lang="en">Ph.D. student<br>Department of Physics, Fudan University</span></dd>
+</div>
+<div class="fact">
+  <dt>
+    <span class="fact-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-atom"></use></svg></span>
+    <span class="fact-label"><span class="lang-zh" lang="zh-CN">课题组</span><span class="lang-en" lang="en">Group</span></span>
+  </dt>
+  <dd><span class="lang-zh" lang="zh-CN">复旦大学计算物质科学研究所<br>导师：龚新高院士</span><span class="lang-en" lang="en">Institute of Computational Materials Science<br>Advisor: Prof. Xin-Gao Gong</span></dd>
+</div>
+<div class="fact">
+  <dt>
+    <span class="fact-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-book"></use></svg></span>
+    <span class="fact-label"><span class="lang-zh" lang="zh-CN">此前</span><span class="lang-en" lang="en">Before</span></span>
+  </dt>
+  <dd><span class="lang-zh" lang="zh-CN">复旦大学物理学系<br>物理学（强基计划）本科，2022–2026</span><span class="lang-en" lang="en">B.Sc. in Physics (Qiangji Plan)<br>Fudan University, 2022–2026</span></dd>
+</div>
+    </dl>
+  </div>
+</section>
+    
+<section class="section section-research" id="research" aria-labelledby="research-title">
+  <div class="container">
+    
+<header class="section-head">
+  <p class="section-index">
+    <span class="section-num">01</span>
+    <span class="section-rule" aria-hidden="true"></span>
+    <span class="section-label"><span class="lang-zh" lang="zh-CN">研究</span><span class="lang-en" lang="en">Research</span></span>
+  </p>
+  <div class="section-heading">
+    <h2 id="research-title"><span class="lang-zh" lang="zh-CN">理论与计算物理，<br>走向 Physics AI</span><span class="lang-en" lang="en">From quantum matter<br>to Physics AI</span></h2>
+    <p class="section-lead"><span class="lang-zh" lang="zh-CN">我的研究从量子多体的电子结构出发，延伸到超导、开放量子系统与机器学习，尝试在物理规律和数据驱动之间建立更紧密的联系。</span><span class="lang-en" lang="en">My research starts from the electronic structure of quantum matter and extends to superconductivity, open quantum systems, and machine learning—seeking a tighter connection between physical laws and data-driven models.</span></p>
+  </div>
+</header>
+    <div class="research-grid">
+      
+<article class="research-card">
+  <div class="research-top">
+    <span class="research-no">R.01</span>
+    <span class="icon-tile"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-network"></use></svg></span>
+  </div>
+  <h3><span class="lang-zh" lang="zh-CN">电子结构与图神经网络</span><span class="lang-en" lang="en">Electronic Structure &amp; Graph Neural Networks</span></h3>
+  <p><span class="lang-zh" lang="zh-CN">发展面向电子结构哈密顿量的图神经网络，让模型从原子构型中学习量子力学性质，探索机器学习与第一性原理计算之间的连接。</span><span class="lang-en" lang="en">Developing graph neural networks for electronic-structure Hamiltonians, learning quantum-mechanical properties directly from atomic structure and bridging machine learning with first-principles calculation.</span></p>
+  <ul class="keywords lang-zh" lang="zh-CN"><li>哈密顿量</li><li>图神经网络</li><li>AI for Science</li></ul><ul class="keywords lang-en" lang="en"><li>Hamiltonians</li><li>Graph neural networks</li><li>AI for Science</li></ul>
+</article>
+<article class="research-card">
+  <div class="research-top">
+    <span class="research-no">R.02</span>
+    <span class="icon-tile"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-pulse"></use></svg></span>
+  </div>
+  <h3><span class="lang-zh" lang="zh-CN">超导与强关联体系</span><span class="lang-en" lang="en">Superconductivity &amp; Strongly Correlated Systems</span></h3>
+  <p><span class="lang-zh" lang="zh-CN">研究超导涡旋钉扎和强关联体系，以第一性原理计算连接缺陷、电子结构与宏观超导性质。</span><span class="lang-en" lang="en">Studying vortex pinning in superconductors and strongly correlated systems, using first-principles calculations to connect defects and electronic structure with emergent superconducting behavior.</span></p>
+  <ul class="keywords lang-zh" lang="zh-CN"><li>超导</li><li>涡旋物理</li><li>第一性原理</li></ul><ul class="keywords lang-en" lang="en"><li>Superconductivity</li><li>Vortex physics</li><li>First principles</li></ul>
+</article>
+<article class="research-card">
+  <div class="research-top">
+    <span class="research-no">R.03</span>
+    <span class="icon-tile"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-waves"></use></svg></span>
+  </div>
+  <h3><span class="lang-zh" lang="zh-CN">开放量子系统</span><span class="lang-en" lang="en">Open Quantum Systems</span></h3>
+  <p><span class="lang-zh" lang="zh-CN">研究周期驱动与耗散量子系统中的非正规动力学、赝谱结构和可观测效应，探索其在量子模拟与量子计算中的可测量预言。</span><span class="lang-en" lang="en">Investigating nonnormal dynamics, pseudospectral structure, and observable signatures in periodically driven, dissipative quantum systems, with an eye toward measurable predictions for quantum simulation and computing.</span></p>
+  <ul class="keywords lang-zh" lang="zh-CN"><li>Floquet 系统</li><li>赝谱</li><li>量子动力学</li></ul><ul class="keywords lang-en" lang="en"><li>Floquet systems</li><li>Pseudospectra</li><li>Quantum dynamics</li></ul>
+</article>
+    </div>
+    <div class="vision">
+      <p class="vision-kicker"><span class="lang-zh" lang="zh-CN">研究愿景 / Research vision</span><span class="lang-en" lang="en">Research vision</span></p>
+      <p class="vision-text"><span class="lang-zh" lang="zh-CN">致力于把物理学的结构、对称性与可解释性带进人工智能，也让人工智能成为探索物质世界的新方法。</span><span class="lang-en" lang="en">I aim to bring physics’ sense of structure, symmetry, and interpretability into artificial intelligence—and to make AI a new way of exploring the material world.</span></p>
+    </div>
+  </div>
+</section>
+    
+<section class="section section-publications" id="publications" aria-labelledby="publications-title">
+  <div class="container">
+    
+<header class="section-head">
+  <p class="section-index">
+    <span class="section-num">02</span>
+    <span class="section-rule" aria-hidden="true"></span>
+    <span class="section-label"><span class="lang-zh" lang="zh-CN">论文</span><span class="lang-en" lang="en">Publications</span></span>
+  </p>
+  <div class="section-heading">
+    <h2 id="publications-title"><span class="lang-zh" lang="zh-CN">论文与预印本</span><span class="lang-en" lang="en">Publications &amp; preprints</span></h2>
+    <p class="section-lead"><span class="lang-zh" lang="zh-CN">以下工作涵盖螺旋位错物理、超导涡旋钉扎、开放量子系统与生成式物理模拟。</span><span class="lang-en" lang="en">Work spanning screw dislocations, vortex pinning in superconductors, open quantum systems, and generative modeling for physics.</span></p>
+  </div>
+</header>
+    <div class="pub-list">
+      
+<article class="pub">
+  <div class="pub-meta">
+    <span class="pub-year">2026</span>
+    <span class="pub-kind"><span class="lang-zh" lang="zh-CN">期刊论文</span><span class="lang-en" lang="en">Journal article</span></span>
+  </div>
+  <div class="pub-body">
+    <div class="pub-badges">
+      <span class="badge badge-venue"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-file-text"></use></svg>Physical Review B 113, 195203</span>
+      <span class="badge badge-role"><span class="badge-dot" aria-hidden="true"></span><span class="lang-zh" lang="zh-CN">共同第一作者</span><span class="lang-en" lang="en">Co-first author</span></span>
+    </div>
+    <h3 class="pub-title"><a href="https://doi.org/10.1103/l93t-lkx2" target="_blank" rel="noopener noreferrer">Symmetry-adapted analysis of screw dislocations: Electronic structure and carrier recombination mechanisms in GaN<span class="sr-only"><span class="lang-zh" lang="zh-CN">在新标签页打开</span><span class="lang-en" lang="en">Opens in a new tab</span></span></a></h3>
+    <p class="pub-authors"><span>Yuncheng Xie<sup aria-hidden="true">*</sup></span>, <span class="self">Haozhe Shi<sup aria-hidden="true">*</sup></span>, <span>Menglin Huang</span>, <span>Weibin Chu</span>, <span>Shiyou Chen</span>, <span>Xin-Gao Gong</span></p>
+    <p class="pub-note"><span class="lang-zh" lang="zh-CN">∗ 共同第一作者</span><span class="lang-en" lang="en">∗ Equal contribution</span></p>
+    <p class="pub-summary"><span class="lang-zh" lang="zh-CN">通过恢复螺旋位错群的精确代数，揭示其潜藏的对称性约束；将此方法用于 GaN，得到能带连接关系与偏振分辨跃迁的选择定则，并表明位错芯的压电效应会显著抑制辐射复合，使非辐射俘获占据主导。</span><span class="lang-en" lang="en">Restoring the exact algebra of the screw-dislocation group reveals hidden symmetry constraints on the electronic structure. Applied to GaN, the approach yields band-connectivity constraints and polarization-resolved selection rules, and shows that a piezoelectric effect at the dislocation core suppresses radiative recombination—leaving nonradiative capture dominant.</span></p>
+    <div class="pub-foot">
+      <ul class="pub-topics lang-zh" lang="zh-CN"><li>螺旋位错</li><li>GaN</li><li>载流子复合</li></ul><ul class="pub-topics lang-en" lang="en"><li>Screw dislocations</li><li>GaN</li><li>Carrier recombination</li></ul>
+      <div class="pub-links"><a class="pub-link" href="https://doi.org/10.1103/l93t-lkx2" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"></use></svg><span>DOI</span><span class="sr-only"><span class="lang-zh" lang="zh-CN">在新标签页打开</span><span class="lang-en" lang="en">Opens in a new tab</span></span></a></div>
+    </div>
+  </div>
+</article>
+<article class="pub">
+  <div class="pub-meta">
+    <span class="pub-year">2026</span>
+    <span class="pub-kind"><span class="lang-zh" lang="zh-CN">预印本</span><span class="lang-en" lang="en">Preprint</span></span>
+  </div>
+  <div class="pub-body">
+    <div class="pub-badges">
+      <span class="badge badge-venue"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-file-text"></use></svg>arXiv:2606.25862</span>
+      <span class="badge badge-role"><span class="badge-dot" aria-hidden="true"></span><span class="lang-zh" lang="zh-CN">第一作者</span><span class="lang-en" lang="en">First author</span></span>
+    </div>
+    <h3 class="pub-title"><a href="https://arxiv.org/abs/2606.25862" target="_blank" rel="noopener noreferrer">First-Principles Quantum-Spectral framework for Elementary Vortex Pinning in superconductors<span class="sr-only"><span class="lang-zh" lang="zh-CN">在新标签页打开</span><span class="lang-en" lang="en">Opens in a new tab</span></span></a></h3>
+    <p class="pub-authors"><span class="self">Haozhe Shi</span>, <span>Yuncheng Xie</span>, <span>Tong Zhang</span>, <span>Weibin Chu</span>, <span>Xin-Gao Gong</span></p>
+    
+    <p class="pub-summary"><span class="lang-zh" lang="zh-CN">建立了从第一性原理计算超导涡旋基本钉扎力的量子谱框架：将缺陷分辨的 DFT/Wannier 电子结构嵌入有限盒投影 Bogoliubov–de Gennes 自由能形式，把涡旋芯准粒子谱的重组转化为钉扎能与力；在 FeSe 和 FeTe 的点缺陷中验证了该机制，并表明 FeTe 的 Fe 位空位钉扎最强。</span><span class="lang-en" lang="en">A first-principles quantum-spectral framework for elementary vortex pinning: defect-resolved DFT/Wannier electronic structures are embedded in a finite-box projected Bogoliubov–de Gennes free-energy formalism, turning defect-induced reorganization of vortex-core quasiparticle spectra into pinning energies and forces. Applied to point defects in FeSe and FeTe, it identifies the Fe-site vacancy in FeTe as the strongest pinner.</span></p>
+    <div class="pub-foot">
+      <ul class="pub-topics lang-zh" lang="zh-CN"><li>超导</li><li>涡旋钉扎</li><li>BdG 理论</li></ul><ul class="pub-topics lang-en" lang="en"><li>Superconductivity</li><li>Vortex pinning</li><li>BdG theory</li></ul>
+      <div class="pub-links"><a class="pub-link" href="https://arxiv.org/abs/2606.25862" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"></use></svg><span>arXiv</span><span class="sr-only"><span class="lang-zh" lang="zh-CN">在新标签页打开</span><span class="lang-en" lang="en">Opens in a new tab</span></span></a></div>
+    </div>
+  </div>
+</article>
+<article class="pub">
+  <div class="pub-meta">
+    <span class="pub-year">2026</span>
+    <span class="pub-kind"><span class="lang-zh" lang="zh-CN">预印本</span><span class="lang-en" lang="en">Preprint</span></span>
+  </div>
+  <div class="pub-body">
+    <div class="pub-badges">
+      <span class="badge badge-venue"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-file-text"></use></svg>arXiv:2605.18360</span>
+      
+    </div>
+    <h3 class="pub-title"><a href="https://arxiv.org/abs/2605.18360" target="_blank" rel="noopener noreferrer">Nested-GPT for variable-multiplicity parton showers: A case study in the resummation of non-global logarithms<span class="sr-only"><span class="lang-zh" lang="zh-CN">在新标签页打开</span><span class="lang-en" lang="en">Opens in a new tab</span></span></a></h3>
+    <p class="pub-authors"><span>Wanchen Li</span>, <span>Ding Yu Shao</span>, <span class="self">Hao-Zhe Shi</span>, <span>Yu-Xuan Sun</span></p>
+    
+    <p class="pub-summary"><span class="lang-zh" lang="zh-CN">提出分层自回归 Transformer 架构 Nested-GPT，用于模拟多重数可变的部分子簇射历史。它按顺序预测发射并学习终止条件；在大 Nc 极限、领头对数精度下，以间隙分数观测量为基准，生成样本在统计误差内与参考簇射一致。</span><span class="lang-en" lang="en">Introduces Nested-GPT, a hierarchical autoregressive Transformer that models parton-shower histories with variable multiplicity. Emissions are generated sequentially with a learned termination condition; benchmarked against a fixed-multiplicity flow-matching model on gap-fraction observables, it agrees with the reference shower within statistical uncertainties at leading-logarithmic accuracy in the large-Nc limit.</span></p>
+    <div class="pub-foot">
+      <ul class="pub-topics lang-zh" lang="zh-CN"><li>部分子簇射</li><li>非全局对数</li><li>生成式 AI</li></ul><ul class="pub-topics lang-en" lang="en"><li>Parton showers</li><li>Non-global logarithms</li><li>Generative AI</li></ul>
+      <div class="pub-links"><a class="pub-link" href="https://arxiv.org/abs/2605.18360" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"></use></svg><span>arXiv</span><span class="sr-only"><span class="lang-zh" lang="zh-CN">在新标签页打开</span><span class="lang-en" lang="en">Opens in a new tab</span></span></a></div>
+    </div>
+  </div>
+</article>
+<article class="pub">
+  <div class="pub-meta">
+    <span class="pub-year">2026</span>
+    <span class="pub-kind"><span class="lang-zh" lang="zh-CN">预印本</span><span class="lang-en" lang="en">Preprint</span></span>
+  </div>
+  <div class="pub-body">
+    <div class="pub-badges">
+      <span class="badge badge-venue"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-file-text"></use></svg>arXiv:2609.37523</span>
+      <span class="badge badge-role"><span class="badge-dot" aria-hidden="true"></span><span class="lang-zh" lang="zh-CN">共同第一作者</span><span class="lang-en" lang="en">Co-first author</span></span>
+    </div>
+    <h3 class="pub-title"><a href="https://arxiv.org/abs/2609.37523" target="_blank" rel="noopener noreferrer">Asymptotic Pseudospectra in Dissipative Floquet Quantum Systems: Geometric Structures and Observable Dynamics<span class="sr-only"><span class="lang-zh" lang="zh-CN">在新标签页打开</span><span class="lang-en" lang="en">Opens in a new tab</span></span></a></h3>
+    <p class="pub-authors"><span>Yuncheng Xie<sup aria-hidden="true">*</sup></span>, <span class="self">Haozhe Shi<sup aria-hidden="true">*</sup></span>, <span>Zhuocheng Ma</span>, <span>Weibin Chu</span>, <span>Xin-Gao Gong</span></p>
+    <p class="pub-note"><span class="lang-zh" lang="zh-CN">∗ 共同第一作者</span><span class="lang-en" lang="en">∗ Equal contribution</span></p>
+    <p class="pub-summary"><span class="lang-zh" lang="zh-CN">针对周期驱动开放量子系统中的非正规动力学，按赝谱残差的渐近标度将单位圆盘划分为指数、代数与有界精度区域，揭示其整体几何结构；并在耗散位移链与手性 XY 模型中，说明该结构如何体现在自旋波观测量中，以及如何导致两种关联信号的保持顺序发生交换。</span><span class="lang-en" lang="en">Addressing nonnormality in periodically driven open quantum systems, this work classifies the unit disk into exponential, algebraic, and bounded-accuracy domains from the asymptotic scaling of pseudospectral residuals. Two solvable models show how the resulting geometry is probed by spin-wave observables and can reverse the retention order of two correlation signals.</span></p>
+    <div class="pub-foot">
+      <ul class="pub-topics lang-zh" lang="zh-CN"><li>开放量子系统</li><li>Floquet 系统</li><li>赝谱</li></ul><ul class="pub-topics lang-en" lang="en"><li>Open quantum systems</li><li>Floquet systems</li><li>Pseudospectra</li></ul>
+      <div class="pub-links"><a class="pub-link" href="https://arxiv.org/abs/2609.37523" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"></use></svg><span>arXiv</span><span class="sr-only"><span class="lang-zh" lang="zh-CN">在新标签页打开</span><span class="lang-en" lang="en">Opens in a new tab</span></span></a></div>
+    </div>
+  </div>
+</article>
+    </div>
+  </div>
+</section>
+    
+<section class="section section-projects" id="projects" aria-labelledby="projects-title">
+  <div class="container">
+    
+<header class="section-head">
+  <p class="section-index">
+    <span class="section-num">03</span>
+    <span class="section-rule" aria-hidden="true"></span>
+    <span class="section-label"><span class="lang-zh" lang="zh-CN">项目</span><span class="lang-en" lang="en">Projects</span></span>
+  </p>
+  <div class="section-heading">
+    <h2 id="projects-title"><span class="lang-zh" lang="zh-CN">开源项目</span><span class="lang-en" lang="en">Open-source projects</span></h2>
+    <p class="section-lead"><span class="lang-zh" lang="zh-CN">把研究中的方法写成可复用的代码，也用智能体与模拟探索物理之外的计算问题。</span><span class="lang-en" lang="en">Research methods turned into reusable code—plus side explorations in agent-based simulation and computational modeling.</span></p>
+  </div>
+</header>
+    <div class="projects-grid">
+      
+<article class="project project-featured">
+  <div class="project-main">
+    <p class="project-kicker"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-folder"></use></svg><span>P.01 / <span class="lang-zh" lang="zh-CN">代表性项目</span><span class="lang-en" lang="en">Featured project</span></span></p>
+    <h3 class="project-title">pinning_algorithm</h3>
+    <p class="project-desc"><span class="lang-zh" lang="zh-CN">超导涡旋钉扎论文的开源代码。面向任意点缺陷，将缺陷分辨的 DFT/Wannier 电子结构与有限盒投影 Bogoliubov–de Gennes 计算结合，评估基本涡旋钉扎能与力；仓库包含严格的生产流程、测试与归档的论文数据。</span><span class="lang-en" lang="en">Open-source code for the vortex-pinning paper. A material-independent workflow that combines defect-resolved DFT/Wannier electronic structure with finite-box projected Bogoliubov–de Gennes calculations to evaluate elementary vortex pinning energies and forces—with strict production validation, tests, and archived paper data.</span></p>
+    <ul class="project-tags lang-zh" lang="zh-CN"><li>超导</li><li>第一性原理</li><li>涡旋物理</li></ul><ul class="project-tags lang-en" lang="en"><li>Superconductivity</li><li>First principles</li><li>Vortex physics</li></ul>
+    <div class="project-foot"><span class="repo-meta">Python · MIT License</span><div class="project-links"><a class="project-link" href="https://github.com/de-Sitter/pinning_algorithm" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-code"></use></svg><span>GitHub</span><span class="sr-only"><span class="lang-zh" lang="zh-CN">在新标签页打开</span><span class="lang-en" lang="en">Opens in a new tab</span></span></a></div></div>
+  </div>
+  <div class="project-side">
+    <div class="vortex-wrap">
+<svg class="vortex-svg" viewBox="0 0 260 260" aria-hidden="true" focusable="false">
+  <g class="vortex-rotor">
+    <circle class="v-ring" cx="130" cy="130" r="98"/>
+    <circle class="v-ring v-dash" cx="130" cy="130" r="74"/>
+    <circle class="v-ring" cx="130" cy="130" r="48"/>
+    <path class="v-wave" d="M130 130C130 92 175 78 195 101c25 30 1 75-40 83-47 9-87-24-85-66 2-42 42-70 81-62"/>
+    <path class="v-wave v-wave-2" d="M130 130c0 18-30 30-46 12-19-22-6-54 23-64"/>
+    <circle class="v-core" cx="130" cy="130" r="5.5"/>
+    <circle class="v-sat" cx="219" cy="92" r="3"/>
+    <circle class="v-sat v-sat-teal" cx="61" cy="184" r="2.5"/>
+  </g>
+  <path class="v-axis" d="M18 130h18M224 130h18M130 18v18M130 224v18"/>
+</svg></div>
+    <ul class="project-highlights lang-zh" lang="zh-CN"><li>支持空位、替位与间隙缺陷</li><li>投影 BdG 自由能与钉扎力</li><li>可复现的论文数据与校验</li></ul><ul class="project-highlights lang-en" lang="en"><li>Vacancies, substitutions, interstitials</li><li>Projected BdG free energy &amp; forces</li><li>Archived, checksummed paper data</li></ul>
+  </div>
+</article>
+<article class="project">
+  <p class="project-kicker"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-folder"></use></svg><span>P.02 / <span class="lang-zh" lang="zh-CN">仓库</span><span class="lang-en" lang="en">Repository</span></span></p>
+  <div class="project-head">
+    <h3 class="project-title">LLM-agents-for-crystalls</h3>
+    
+  </div>
+  <p class="project-desc"><span class="lang-zh" lang="zh-CN">面向晶体结构发现的多智能体闭环系统：材料学原理在提出、反驳与对照实验中被检验，再被转化为候选设计；MatterGen 负责生成结构，统一评估器返回稳定性、新颖性与 S.U.N. 反馈。</span><span class="lang-en" lang="en">A closed-loop multi-agent system for crystal discovery. LLM agents propose and stress-test materials principles, design controlled experiments, and translate validated experience into candidate requests; MatterGen generates structures while a unified evaluator returns stability, novelty, and S.U.N. feedback.</span></p>
+  <ul class="project-tags lang-zh" lang="zh-CN"><li>LLM 智能体</li><li>晶体发现</li><li>MatterGen</li></ul><ul class="project-tags lang-en" lang="en"><li>LLM agents</li><li>Crystal discovery</li><li>MatterGen</li></ul>
+  <div class="project-foot"><span class="repo-meta">Python · Apache-2.0</span><div class="project-links"><a class="project-link" href="https://github.com/de-Sitter/LLM-agents-for-crystalls" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-code"></use></svg><span>GitHub</span><span class="sr-only"><span class="lang-zh" lang="zh-CN">在新标签页打开</span><span class="lang-en" lang="en">Opens in a new tab</span></span></a></div></div>
+</article>
+<article class="project">
+  <p class="project-kicker"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-folder"></use></svg><span>P.03 / <span class="lang-zh" lang="zh-CN">仓库</span><span class="lang-en" lang="en">Repository</span></span></p>
+  <div class="project-head">
+    <h3 class="project-title">NGL-AI</h3>
+    <span class="project-status"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-lock"></use></svg><span class="lang-zh" lang="zh-CN">代码暂未公开</span><span class="lang-en" lang="en">Code not yet public</span></span>
+  </div>
+  <p class="project-desc"><span class="lang-zh" lang="zh-CN">面向非全局对数（Non-Global Logarithms）的 AI 建模项目。相关论文提出分层自回归架构 Nested-GPT，用于模拟多重数可变的部分子簇射；仓库目前尚未公开。</span><span class="lang-en" lang="en">An AI project centered on non-global logarithms. The associated paper introduces Nested-GPT, a hierarchical autoregressive architecture for parton-shower histories with variable multiplicity. The code repository is not yet public.</span></p>
+  <ul class="project-tags lang-zh" lang="zh-CN"><li>生成模型</li><li>部分子簇射</li><li>粒子物理</li></ul><ul class="project-tags lang-en" lang="en"><li>Generative models</li><li>Parton showers</li><li>Particle physics</li></ul>
+  <div class="project-foot"><span class="repo-meta">Python · Generative AI</span><div class="project-links"><a class="project-link" href="https://arxiv.org/abs/2605.18360" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"></use></svg><span>arXiv</span><span class="sr-only"><span class="lang-zh" lang="zh-CN">在新标签页打开</span><span class="lang-en" lang="en">Opens in a new tab</span></span></a></div></div>
+</article>
+<article class="project">
+  <p class="project-kicker"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-folder"></use></svg><span>P.04 / <span class="lang-zh" lang="zh-CN">仓库</span><span class="lang-en" lang="en">Repository</span></span></p>
+  <div class="project-head">
+    <h3 class="project-title">ASFM</h3>
+    
+  </div>
+  <p class="project-desc"><span class="lang-zh" lang="zh-CN">一个多智能体模拟金融市场，用于研究封闭虚拟世界中的涌现行为：价格偏离、共识崩塌、流动性黑洞与 KOL 演化。系统包含多资产限价订单簿、1000 个异质智能体、新闻生成、社交广场，以及 PostgreSQL 与 Celery/Redis 基础设施。</span><span class="lang-en" lang="en">A multi-agent simulated financial market for studying emergent phenomena—price deviation, consensus collapse, liquidity black holes, and KOL evolution—in a closed virtual world. It couples a long-only limit-order book with 1,000 heterogeneous agents, a stylized news hub, a social plaza, PostgreSQL persistence, and Celery/Redis scheduling.</span></p>
+  <ul class="project-tags lang-zh" lang="zh-CN"><li>多智能体</li><li>订单簿</li><li>涌现行为</li></ul><ul class="project-tags lang-en" lang="en"><li>Multi-agent systems</li><li>Order book</li><li>Emergent behavior</li></ul>
+  <div class="project-foot"><span class="repo-meta">Python · Multi-agent simulation</span><div class="project-links"><a class="project-link" href="https://github.com/de-Sitter/ASFM" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-code"></use></svg><span>GitHub</span><span class="sr-only"><span class="lang-zh" lang="zh-CN">在新标签页打开</span><span class="lang-en" lang="en">Opens in a new tab</span></span></a></div></div>
+</article>
+<article class="project">
+  <p class="project-kicker"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-folder"></use></svg><span>P.05 / <span class="lang-zh" lang="zh-CN">仓库</span><span class="lang-en" lang="en">Repository</span></span></p>
+  <div class="project-head">
+    <h3 class="project-title">Flight-Simulation</h3>
+    
+  </div>
+  <p class="project-desc"><span class="lang-zh" lang="zh-CN">一个可扩展的六自由度飞行仿真框架：以 Newton–Euler 刚体动力学和 RK4 积分为核心，结合经验气动原型、CFD 数据驱动的插值与混合气动模型，并提供实时输入、GUI、网络接口和 SU2 自动化工具。</span><span class="lang-en" lang="en">An extensible six-degree-of-freedom flight simulation framework built on Newton–Euler rigid-body dynamics with RK4 integration. It combines an empirical aerodynamic prototype with a CFD-data-driven interpolated and hybrid aerodynamic model, and includes real-time I/O, a GUI, networking, and SU2 automation utilities.</span></p>
+  <ul class="project-tags lang-zh" lang="zh-CN"><li>飞行力学</li><li>CFD</li><li>RK4</li></ul><ul class="project-tags lang-en" lang="en"><li>Flight dynamics</li><li>CFD</li><li>RK4</li></ul>
+  <div class="project-foot"><span class="repo-meta">Python · 6DOF simulation</span><div class="project-links"><a class="project-link" href="https://github.com/de-Sitter/Flight-Simulation" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-code"></use></svg><span>GitHub</span><span class="sr-only"><span class="lang-zh" lang="zh-CN">在新标签页打开</span><span class="lang-en" lang="en">Opens in a new tab</span></span></a></div></div>
+</article>
+    </div>
+  </div>
+</section>
+    
+<section class="section section-honors" id="honors" aria-labelledby="honors-title">
+  <div class="container">
+    
+<header class="section-head">
+  <p class="section-index">
+    <span class="section-num">04</span>
+    <span class="section-rule" aria-hidden="true"></span>
+    <span class="section-label"><span class="lang-zh" lang="zh-CN">荣誉</span><span class="lang-en" lang="en">Honors</span></span>
+  </p>
+  <div class="section-heading">
+    <h2 id="honors-title"><span class="lang-zh" lang="zh-CN">荣誉与奖学金</span><span class="lang-en" lang="en">Honors &amp; awards</span></h2>
+    <p class="section-lead"><span class="lang-zh" lang="zh-CN">求学期间获得的部分奖学金、荣誉称号与竞赛奖项。</span><span class="lang-en" lang="en">Selected scholarships, distinctions, and competitions from my time at Fudan and before.</span></p>
+  </div>
+</header>
+    <div class="honors-grid">
+      
+<article class="honor-group">
+  <header class="honor-head">
+    <span class="icon-tile"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-award"></use></svg></span>
+    <h3><span class="lang-zh" lang="zh-CN">奖学金</span><span class="lang-en" lang="en">Scholarships</span></h3>
+    <span class="honor-count" aria-hidden="true">08</span>
+  </header>
+  <ul class="honor-list"><li class="honor-item"><span class="honor-year">2025–2026</span><span class="honor-text"><span class="lang-zh" lang="zh-CN">华为奖学金</span><span class="lang-en" lang="en">Huawei Scholarship</span></span></li><li class="honor-item"><span class="honor-year">2026</span><span class="honor-text"><span class="lang-zh" lang="zh-CN">复旦大学毕业生奖学金二等奖</span><span class="lang-en" lang="en">Fudan University Graduation Scholarship, Second Prize</span></span></li><li class="honor-item"><span class="honor-year">2024–2025</span><span class="honor-text"><span class="lang-zh" lang="zh-CN">华泰证券科技奖学金</span><span class="lang-en" lang="en">Huatai Securities Science &amp; Technology Scholarship</span></span></li><li class="honor-item"><span class="honor-year">2024–2025</span><span class="honor-text"><span class="lang-zh" lang="zh-CN">复旦大学本科生基础学科奖学金</span><span class="lang-en" lang="en">Fudan Undergraduate Basic Disciplines Scholarship</span></span></li><li class="honor-item"><span class="honor-year">2023–2024</span><span class="honor-text"><span class="lang-zh" lang="zh-CN">国家奖学金</span><span class="lang-en" lang="en">National Scholarship</span></span></li><li class="honor-item"><span class="honor-year">2023–2024</span><span class="honor-text"><span class="lang-zh" lang="zh-CN">复旦大学本科生基础学科奖学金</span><span class="lang-en" lang="en">Fudan Undergraduate Basic Disciplines Scholarship</span></span></li><li class="honor-item"><span class="honor-year">2022–2023</span><span class="honor-text"><span class="lang-zh" lang="zh-CN">复旦大学优秀学生奖学金三等奖</span><span class="lang-en" lang="en">Fudan University Outstanding Student Scholarship, Third Prize</span></span></li><li class="honor-item"><span class="honor-year">2022</span><span class="honor-text"><span class="lang-zh" lang="zh-CN">复旦大学新生奖学金</span><span class="lang-en" lang="en">Fudan University Freshman Scholarship</span></span></li></ul>
+</article>
+<article class="honor-group">
+  <header class="honor-head">
+    <span class="icon-tile"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-sparkles"></use></svg></span>
+    <h3><span class="lang-zh" lang="zh-CN">荣誉与称号</span><span class="lang-en" lang="en">Distinctions</span></h3>
+    <span class="honor-count" aria-hidden="true">07</span>
+  </header>
+  <ul class="honor-list"><li class="honor-item"><span class="honor-year">2026</span><span class="honor-text"><span class="lang-zh" lang="zh-CN">上海市优秀毕业生</span><span class="lang-en" lang="en">Shanghai Outstanding Graduate</span></span></li><li class="honor-item"><span class="honor-year">2026</span><span class="honor-text"><span class="lang-zh" lang="zh-CN">复旦大学 2026 届“毕业生之星”</span><span class="lang-en" lang="en">Fudan University “Graduate Star,” Class of 2026</span></span></li><li class="honor-item"><span class="honor-year">2025</span><span class="honor-text"><span class="lang-zh" lang="zh-CN">复旦大学优秀学生标兵</span><span class="lang-en" lang="en">Fudan University Outstanding Student Model</span></span></li><li class="honor-item"><span class="honor-year">2025</span><span class="honor-text"><span class="lang-zh" lang="zh-CN">复旦大学优秀共青团员称号</span><span class="lang-en" lang="en">Fudan University Outstanding Communist Youth League Member</span></span></li><li class="honor-item"><span class="honor-year">2025</span><span class="honor-text"><span class="lang-zh" lang="zh-CN">复旦大学物理学系“基础学科拔尖学生培养计划”荣誉学生</span><span class="lang-en" lang="en">Honor Student, Top-Notch Student Training Program in Basic Disciplines, Department of Physics</span></span></li><li class="honor-item"><span class="honor-year">2024</span><span class="honor-text"><span class="lang-zh" lang="zh-CN">复旦大学优秀学生称号</span><span class="lang-en" lang="en">Fudan University Outstanding Student</span></span></li><li class="honor-item"><span class="honor-year">2023 · 2024</span><span class="honor-text"><span class="lang-zh" lang="zh-CN">复旦大学物理学系荣誉学生</span><span class="lang-en" lang="en">Department of Physics Honor Student</span></span></li></ul>
+</article>
+<article class="honor-group">
+  <header class="honor-head">
+    <span class="icon-tile"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-flask"></use></svg></span>
+    <h3><span class="lang-zh" lang="zh-CN">竞赛与研究</span><span class="lang-en" lang="en">Competitions &amp; research</span></h3>
+    <span class="honor-count" aria-hidden="true">05</span>
+  </header>
+  <ul class="honor-list"><li class="honor-item"><span class="honor-year">2024 · 2025</span><span class="honor-text"><span class="lang-zh" lang="zh-CN">丘成桐全国大学生数学竞赛数学物理部分优胜奖</span><span class="lang-en" lang="en">Merit Award, Mathematics/Physics Track, Shing-Tung Yau College Student Mathematics Competitions</span></span></li><li class="honor-item"><span class="honor-year">2024</span><span class="honor-text"><span class="lang-zh" lang="zh-CN">主持国家自然科学基金青年基础研究基金项目</span><span class="lang-en" lang="en">Principal Investigator, NSFC Youth Basic Research Fund Project</span></span></li><li class="honor-item"><span class="honor-year">2024</span><span class="honor-text"><span class="lang-zh" lang="zh-CN">主持复旦大学曦源项目</span><span class="lang-en" lang="en">Principal Investigator, Fudan University Xiyuan Project</span></span></li><li class="honor-item"><span class="honor-year">2022</span><span class="honor-text"><span class="lang-zh" lang="zh-CN">全国大学生数学竞赛上海赛区二等奖</span><span class="lang-en" lang="en">Second Prize, Shanghai Division, Chinese Mathematics Competitions for College Students</span></span></li><li class="honor-item"><span class="honor-year">2021</span><span class="honor-text"><span class="lang-zh" lang="zh-CN">第 38 届全国中学生物理竞赛决赛铜牌</span><span class="lang-en" lang="en">Bronze Medal, 38th Chinese Physics Olympiad Final</span></span></li></ul>
+</article>
+    </div>
+  </div>
+</section>
+    
+<section class="section section-contact" id="contact" aria-labelledby="contact-title">
+  <div class="container">
+    <div class="contact-card">
+      <div class="contact-main">
+        <p class="contact-kicker">05 <span class="contact-slash">/</span> <span class="lang-zh" lang="zh-CN">保持联系</span><span class="lang-en" lang="en">Get in touch</span></p>
+        <h2 id="contact-title"><span class="lang-zh" lang="zh-CN">欢迎交流。</span><span class="lang-en" lang="en">Let’s talk.</span></h2>
+        <p class="contact-text"><span class="lang-zh" lang="zh-CN">无论是研究合作、学术讨论，还是关于 Physics × AI 的想法，都欢迎写信给我。</span><span class="lang-en" lang="en">Whether it is a research collaboration, an academic question, or an idea about Physics × AI, I would be glad to hear from you.</span></p>
+      </div>
+      <div class="contact-side">
+        <a class="contact-email" href="mailto:haozheshi869@gmail.com"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-mail"></use></svg><span>haozheshi869@gmail.com</span></a>
+        <div class="contact-links"><a class="contact-link" href="https://github.com/de-Sitter" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-code"></use></svg><span>GitHub</span><span class="sr-only"><span class="lang-zh" lang="zh-CN">在新标签页打开</span><span class="lang-en" lang="en">Opens in a new tab</span></span></a><a class="contact-link" href="https://orcid.org/0009-0004-8513-8910" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-id-card"></use></svg><span>ORCID</span><span class="sr-only"><span class="lang-zh" lang="zh-CN">在新标签页打开</span><span class="lang-en" lang="en">Opens in a new tab</span></span></a></div>
+        <p class="contact-place"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-map-pin"></use></svg><span class="lang-zh" lang="zh-CN">复旦大学物理学系 · 上海</span><span class="lang-en" lang="en">Department of Physics, Fudan University · Shanghai</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+  </main>
+  
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p class="footer-copy"><span>© 2026</span> <span class="lang-zh" lang="zh-CN">施昊哲</span><span class="lang-en" lang="en">Haozhe Shi</span> <span class="footer-sep" aria-hidden="true">·</span> <span>Physics × AI</span></p>
+    <a class="footer-top" href="#top"><span class="lang-zh" lang="zh-CN">回到顶部</span><span class="lang-en" lang="en">Back to top</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up"></use></svg></a>
+  </div>
+</footer>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,855 @@
+{
+  "meta": {
+    "siteUrl": "https://de-sitter.github.io/",
+    "title": {
+      "zh": "施昊哲 · 复旦大学物理学系",
+      "en": "Haozhe Shi · Department of Physics, Fudan University"
+    },
+    "description": {
+      "zh": "施昊哲，复旦大学物理学系博士研究生，师从龚新高院士。研究兴趣包括面向电子结构哈密顿量的图神经网络、超导与强关联体系、开放量子系统，以及 Physics AI。",
+      "en": "Haozhe Shi is a Ph.D. student in the Department of Physics at Fudan University, advised by Prof. Xin-Gao Gong. His research spans graph neural networks for electronic-structure Hamiltonians, superconductivity and strongly correlated systems, open quantum systems, and Physics AI."
+    },
+    "ogTitle": "Haozhe Shi — Physics × AI at Fudan University",
+    "ogDescription": "Ph.D. student in Physics at Fudan University, working at the intersection of theoretical and computational physics and artificial intelligence.",
+    "lastModified": "2026-12-30"
+  },
+  "ui": {
+    "skip": {
+      "zh": "跳到主要内容",
+      "en": "Skip to main content"
+    },
+    "menuLabel": {
+      "zh": "导航菜单",
+      "en": "Navigation menu"
+    },
+    "navLabel": {
+      "zh": "主导航",
+      "en": "Primary navigation"
+    },
+    "languageGroup": {
+      "zh": "语言",
+      "en": "Language"
+    },
+    "newTab": {
+      "zh": "在新标签页打开",
+      "en": "Opens in a new tab"
+    },
+    "backToTop": {
+      "zh": "回到顶部",
+      "en": "Back to top"
+    },
+    "featuredProject": {
+      "zh": "代表性项目",
+      "en": "Featured project"
+    },
+    "repository": {
+      "zh": "仓库",
+      "en": "Repository"
+    },
+    "codeNotPublic": {
+      "zh": "代码暂未公开",
+      "en": "Code not yet public"
+    },
+    "equalContribution": {
+      "zh": "∗ 共同第一作者",
+      "en": "∗ Equal contribution"
+    }
+  },
+  "nav": [
+    {
+      "id": "research",
+      "zh": "研究",
+      "en": "Research"
+    },
+    {
+      "id": "publications",
+      "zh": "论文",
+      "en": "Publications"
+    },
+    {
+      "id": "projects",
+      "zh": "项目",
+      "en": "Projects"
+    },
+    {
+      "id": "honors",
+      "zh": "荣誉",
+      "en": "Honors"
+    },
+    {
+      "id": "contact",
+      "zh": "联系",
+      "en": "Contact"
+    }
+  ],
+  "hero": {
+    "eyebrow": {
+      "zh": "复旦大学物理学系 · 博士研究生",
+      "en": "Ph.D. Student · Department of Physics, Fudan University"
+    },
+    "latin": {
+      "zh": "Haozhe Shi",
+      "en": "施昊哲"
+    },
+    "role": {
+      "zh": "理论物理 · 计算物理 · AI for Science",
+      "en": "Theoretical physics · AI for Science"
+    },
+    "lead": {
+      "zh": "我在复旦大学物理学系攻读博士学位，师从龚新高院士，研究兴趣横跨电子结构、超导与强关联体系、开放量子系统，以及面向物理的机器学习。希望以物理学的结构洞察与人工智能的方法，共同推进 Physics AI 的新范式。",
+      "en": "I am a Ph.D. student in the Department of Physics at Fudan University, advised by Prof. Xin-Gao Gong. My interests span electronic structure, superconductivity and strongly correlated systems, open quantum systems, and machine learning for physics—bringing the structural insight of physics together with AI to explore a new paradigm of Physics AI."
+    },
+    "primaryCta": {
+      "zh": "探索研究",
+      "en": "Explore research"
+    },
+    "secondaryCta": {
+      "zh": "写封邮件",
+      "en": "Send an email"
+    },
+    "figure": {
+      "topLeft": "FIG. 01",
+      "topRight": "PHYSICS × AI",
+      "alt": {
+        "zh": "Haozhe Shi 的 GitHub 头像：深蓝色星空与旋涡",
+        "en": "Haozhe Shi's GitHub avatar: a swirling blue vortex in a star field"
+      },
+      "chips": {
+        "zh": [
+          "电子结构",
+          "开放量子系统",
+          "AI for Science"
+        ],
+        "en": [
+          "Electronic structure",
+          "Open quantum systems",
+          "AI for Science"
+        ]
+      },
+      "caption": {
+        "zh": "从量子物质到机器学习的研究视野。",
+        "en": "A research horizon from quantum matter to machine learning."
+      },
+      "bottomLeft": "de-Sitter",
+      "bottomRight": "Shanghai · 31.30°N"
+    }
+  },
+  "facts": [
+    {
+      "icon": "graduation",
+      "label": {
+        "zh": "当前",
+        "en": "Now"
+      },
+      "value": {
+        "zh": "复旦大学物理学系\n博士研究生（2026 级）",
+        "en": "Ph.D. student\nDepartment of Physics, Fudan University"
+      }
+    },
+    {
+      "icon": "atom",
+      "label": {
+        "zh": "课题组",
+        "en": "Group"
+      },
+      "value": {
+        "zh": "复旦大学计算物质科学研究所\n导师：龚新高院士",
+        "en": "Institute of Computational Materials Science\nAdvisor: Prof. Xin-Gao Gong"
+      }
+    },
+    {
+      "icon": "book",
+      "label": {
+        "zh": "此前",
+        "en": "Before"
+      },
+      "value": {
+        "zh": "复旦大学物理学系\n物理学（强基计划）本科，2022–2026",
+        "en": "B.Sc. in Physics (Qiangji Plan)\nFudan University, 2022–2026"
+      }
+    }
+  ],
+  "research": {
+    "index": "01",
+    "label": {
+      "zh": "研究",
+      "en": "Research"
+    },
+    "heading": {
+      "zh": "理论与计算物理，\n走向 Physics AI",
+      "en": "From quantum matter\nto Physics AI"
+    },
+    "lead": {
+      "zh": "我的研究从量子多体的电子结构出发，延伸到超导、开放量子系统与机器学习，尝试在物理规律和数据驱动之间建立更紧密的联系。",
+      "en": "My research starts from the electronic structure of quantum matter and extends to superconductivity, open quantum systems, and machine learning—seeking a tighter connection between physical laws and data-driven models."
+    },
+    "cards": [
+      {
+        "no": "R.01",
+        "icon": "network",
+        "title": {
+          "zh": "电子结构与图神经网络",
+          "en": "Electronic Structure & Graph Neural Networks"
+        },
+        "desc": {
+          "zh": "发展面向电子结构哈密顿量的图神经网络，让模型从原子构型中学习量子力学性质，探索机器学习与第一性原理计算之间的连接。",
+          "en": "Developing graph neural networks for electronic-structure Hamiltonians, learning quantum-mechanical properties directly from atomic structure and bridging machine learning with first-principles calculation."
+        },
+        "tags": {
+          "zh": [
+            "哈密顿量",
+            "图神经网络",
+            "AI for Science"
+          ],
+          "en": [
+            "Hamiltonians",
+            "Graph neural networks",
+            "AI for Science"
+          ]
+        }
+      },
+      {
+        "no": "R.02",
+        "icon": "pulse",
+        "title": {
+          "zh": "超导与强关联体系",
+          "en": "Superconductivity & Strongly Correlated Systems"
+        },
+        "desc": {
+          "zh": "研究超导涡旋钉扎和强关联体系，以第一性原理计算连接缺陷、电子结构与宏观超导性质。",
+          "en": "Studying vortex pinning in superconductors and strongly correlated systems, using first-principles calculations to connect defects and electronic structure with emergent superconducting behavior."
+        },
+        "tags": {
+          "zh": [
+            "超导",
+            "涡旋物理",
+            "第一性原理"
+          ],
+          "en": [
+            "Superconductivity",
+            "Vortex physics",
+            "First principles"
+          ]
+        }
+      },
+      {
+        "no": "R.03",
+        "icon": "waves",
+        "title": {
+          "zh": "开放量子系统",
+          "en": "Open Quantum Systems"
+        },
+        "desc": {
+          "zh": "研究周期驱动与耗散量子系统中的非正规动力学、赝谱结构和可观测效应，探索其在量子模拟与量子计算中的可测量预言。",
+          "en": "Investigating nonnormal dynamics, pseudospectral structure, and observable signatures in periodically driven, dissipative quantum systems, with an eye toward measurable predictions for quantum simulation and computing."
+        },
+        "tags": {
+          "zh": [
+            "Floquet 系统",
+            "赝谱",
+            "量子动力学"
+          ],
+          "en": [
+            "Floquet systems",
+            "Pseudospectra",
+            "Quantum dynamics"
+          ]
+        }
+      }
+    ],
+    "vision": {
+      "kicker": {
+        "zh": "研究愿景 / Research vision",
+        "en": "Research vision"
+      },
+      "text": {
+        "zh": "致力于把物理学的结构、对称性与可解释性带进人工智能，也让人工智能成为探索物质世界的新方法。",
+        "en": "I aim to bring physics’ sense of structure, symmetry, and interpretability into artificial intelligence—and to make AI a new way of exploring the material world."
+      }
+    }
+  },
+  "publications": {
+    "index": "02",
+    "label": {
+      "zh": "论文",
+      "en": "Publications"
+    },
+    "heading": {
+      "zh": "论文与预印本",
+      "en": "Publications & preprints"
+    },
+    "lead": {
+      "zh": "以下工作涵盖螺旋位错物理、超导涡旋钉扎、开放量子系统与生成式物理模拟。",
+      "en": "Work spanning screw dislocations, vortex pinning in superconductors, open quantum systems, and generative modeling for physics."
+    },
+    "items": [
+      {
+        "year": "2026",
+        "venue": "Physical Review B 113, 195203",
+        "kind": {
+          "zh": "期刊论文",
+          "en": "Journal article"
+        },
+        "role": {
+          "zh": "共同第一作者",
+          "en": "Co-first author"
+        },
+        "title": "Symmetry-adapted analysis of screw dislocations: Electronic structure and carrier recombination mechanisms in GaN",
+        "authors": [
+          {
+            "name": "Yuncheng Xie",
+            "cofirst": true
+          },
+          {
+            "name": "Haozhe Shi",
+            "self": true,
+            "cofirst": true
+          },
+          {
+            "name": "Menglin Huang"
+          },
+          {
+            "name": "Weibin Chu"
+          },
+          {
+            "name": "Shiyou Chen"
+          },
+          {
+            "name": "Xin-Gao Gong"
+          }
+        ],
+        "summary": {
+          "zh": "通过恢复螺旋位错群的精确代数，揭示其潜藏的对称性约束；将此方法用于 GaN，得到能带连接关系与偏振分辨跃迁的选择定则，并表明位错芯的压电效应会显著抑制辐射复合，使非辐射俘获占据主导。",
+          "en": "Restoring the exact algebra of the screw-dislocation group reveals hidden symmetry constraints on the electronic structure. Applied to GaN, the approach yields band-connectivity constraints and polarization-resolved selection rules, and shows that a piezoelectric effect at the dislocation core suppresses radiative recombination—leaving nonradiative capture dominant."
+        },
+        "topics": {
+          "zh": [
+            "螺旋位错",
+            "GaN",
+            "载流子复合"
+          ],
+          "en": [
+            "Screw dislocations",
+            "GaN",
+            "Carrier recombination"
+          ]
+        },
+        "links": [
+          {
+            "label": "DOI",
+            "href": "https://doi.org/10.1103/l93t-lkx2",
+            "icon": "arrow-up-right"
+          }
+        ]
+      },
+      {
+        "year": "2026",
+        "venue": "arXiv:2606.25862",
+        "kind": {
+          "zh": "预印本",
+          "en": "Preprint"
+        },
+        "role": {
+          "zh": "第一作者",
+          "en": "First author"
+        },
+        "title": "First-Principles Quantum-Spectral framework for Elementary Vortex Pinning in superconductors",
+        "authors": [
+          {
+            "name": "Haozhe Shi",
+            "self": true
+          },
+          {
+            "name": "Yuncheng Xie"
+          },
+          {
+            "name": "Tong Zhang"
+          },
+          {
+            "name": "Weibin Chu"
+          },
+          {
+            "name": "Xin-Gao Gong"
+          }
+        ],
+        "summary": {
+          "zh": "建立了从第一性原理计算超导涡旋基本钉扎力的量子谱框架：将缺陷分辨的 DFT/Wannier 电子结构嵌入有限盒投影 Bogoliubov–de Gennes 自由能形式，把涡旋芯准粒子谱的重组转化为钉扎能与力；在 FeSe 和 FeTe 的点缺陷中验证了该机制，并表明 FeTe 的 Fe 位空位钉扎最强。",
+          "en": "A first-principles quantum-spectral framework for elementary vortex pinning: defect-resolved DFT/Wannier electronic structures are embedded in a finite-box projected Bogoliubov–de Gennes free-energy formalism, turning defect-induced reorganization of vortex-core quasiparticle spectra into pinning energies and forces. Applied to point defects in FeSe and FeTe, it identifies the Fe-site vacancy in FeTe as the strongest pinner."
+        },
+        "topics": {
+          "zh": [
+            "超导",
+            "涡旋钉扎",
+            "BdG 理论"
+          ],
+          "en": [
+            "Superconductivity",
+            "Vortex pinning",
+            "BdG theory"
+          ]
+        },
+        "links": [
+          {
+            "label": "arXiv",
+            "href": "https://arxiv.org/abs/2606.25862",
+            "icon": "arrow-up-right"
+          }
+        ]
+      },
+      {
+        "year": "2026",
+        "venue": "arXiv:2605.18360",
+        "kind": {
+          "zh": "预印本",
+          "en": "Preprint"
+        },
+        "title": "Nested-GPT for variable-multiplicity parton showers: A case study in the resummation of non-global logarithms",
+        "authors": [
+          {
+            "name": "Wanchen Li"
+          },
+          {
+            "name": "Ding Yu Shao"
+          },
+          {
+            "name": "Hao-Zhe Shi",
+            "self": true
+          },
+          {
+            "name": "Yu-Xuan Sun"
+          }
+        ],
+        "summary": {
+          "zh": "提出分层自回归 Transformer 架构 Nested-GPT，用于模拟多重数可变的部分子簇射历史。它按顺序预测发射并学习终止条件；在大 Nc 极限、领头对数精度下，以间隙分数观测量为基准，生成样本在统计误差内与参考簇射一致。",
+          "en": "Introduces Nested-GPT, a hierarchical autoregressive Transformer that models parton-shower histories with variable multiplicity. Emissions are generated sequentially with a learned termination condition; benchmarked against a fixed-multiplicity flow-matching model on gap-fraction observables, it agrees with the reference shower within statistical uncertainties at leading-logarithmic accuracy in the large-Nc limit."
+        },
+        "topics": {
+          "zh": [
+            "部分子簇射",
+            "非全局对数",
+            "生成式 AI"
+          ],
+          "en": [
+            "Parton showers",
+            "Non-global logarithms",
+            "Generative AI"
+          ]
+        },
+        "links": [
+          {
+            "label": "arXiv",
+            "href": "https://arxiv.org/abs/2605.18360",
+            "icon": "arrow-up-right"
+          }
+        ]
+      },
+      {
+        "year": "2026",
+        "venue": "arXiv:2609.37523",
+        "kind": {
+          "zh": "预印本",
+          "en": "Preprint"
+        },
+        "role": {
+          "zh": "共同第一作者",
+          "en": "Co-first author"
+        },
+        "title": "Asymptotic Pseudospectra in Dissipative Floquet Quantum Systems: Geometric Structures and Observable Dynamics",
+        "authors": [
+          {
+            "name": "Yuncheng Xie",
+            "cofirst": true
+          },
+          {
+            "name": "Haozhe Shi",
+            "self": true,
+            "cofirst": true
+          },
+          {
+            "name": "Zhuocheng Ma"
+          },
+          {
+            "name": "Weibin Chu"
+          },
+          {
+            "name": "Xin-Gao Gong"
+          }
+        ],
+        "summary": {
+          "zh": "针对周期驱动开放量子系统中的非正规动力学，按赝谱残差的渐近标度将单位圆盘划分为指数、代数与有界精度区域，揭示其整体几何结构；并在耗散位移链与手性 XY 模型中，说明该结构如何体现在自旋波观测量中，以及如何导致两种关联信号的保持顺序发生交换。",
+          "en": "Addressing nonnormality in periodically driven open quantum systems, this work classifies the unit disk into exponential, algebraic, and bounded-accuracy domains from the asymptotic scaling of pseudospectral residuals. Two solvable models show how the resulting geometry is probed by spin-wave observables and can reverse the retention order of two correlation signals."
+        },
+        "topics": {
+          "zh": [
+            "开放量子系统",
+            "Floquet 系统",
+            "赝谱"
+          ],
+          "en": [
+            "Open quantum systems",
+            "Floquet systems",
+            "Pseudospectra"
+          ]
+        },
+        "links": [
+          {
+            "label": "arXiv",
+            "href": "https://arxiv.org/abs/2609.37523",
+            "icon": "arrow-up-right"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "index": "03",
+    "label": {
+      "zh": "项目",
+      "en": "Projects"
+    },
+    "heading": {
+      "zh": "开源项目",
+      "en": "Open-source projects"
+    },
+    "lead": {
+      "zh": "把研究中的方法写成可复用的代码，也用智能体与模拟探索物理之外的计算问题。",
+      "en": "Research methods turned into reusable code—plus side explorations in agent-based simulation and computational modeling."
+    },
+    "items": [
+      {
+        "no": "P.01",
+        "featured": true,
+        "title": "pinning_algorithm",
+        "desc": {
+          "zh": "超导涡旋钉扎论文的开源代码。面向任意点缺陷，将缺陷分辨的 DFT/Wannier 电子结构与有限盒投影 Bogoliubov–de Gennes 计算结合，评估基本涡旋钉扎能与力；仓库包含严格的生产流程、测试与归档的论文数据。",
+          "en": "Open-source code for the vortex-pinning paper. A material-independent workflow that combines defect-resolved DFT/Wannier electronic structure with finite-box projected Bogoliubov–de Gennes calculations to evaluate elementary vortex pinning energies and forces—with strict production validation, tests, and archived paper data."
+        },
+        "meta": "Python · MIT License",
+        "tags": {
+          "zh": [
+            "超导",
+            "第一性原理",
+            "涡旋物理"
+          ],
+          "en": [
+            "Superconductivity",
+            "First principles",
+            "Vortex physics"
+          ]
+        },
+        "highlights": {
+          "zh": [
+            "支持空位、替位与间隙缺陷",
+            "投影 BdG 自由能与钉扎力",
+            "可复现的论文数据与校验"
+          ],
+          "en": [
+            "Vacancies, substitutions, interstitials",
+            "Projected BdG free energy & forces",
+            "Archived, checksummed paper data"
+          ]
+        },
+        "links": [
+          {
+            "label": "GitHub",
+            "href": "https://github.com/de-Sitter/pinning_algorithm",
+            "icon": "code"
+          }
+        ]
+      },
+      {
+        "no": "P.02",
+        "title": "LLM-agents-for-crystalls",
+        "desc": {
+          "zh": "面向晶体结构发现的多智能体闭环系统：材料学原理在提出、反驳与对照实验中被检验，再被转化为候选设计；MatterGen 负责生成结构，统一评估器返回稳定性、新颖性与 S.U.N. 反馈。",
+          "en": "A closed-loop multi-agent system for crystal discovery. LLM agents propose and stress-test materials principles, design controlled experiments, and translate validated experience into candidate requests; MatterGen generates structures while a unified evaluator returns stability, novelty, and S.U.N. feedback."
+        },
+        "meta": "Python · Apache-2.0",
+        "tags": {
+          "zh": [
+            "LLM 智能体",
+            "晶体发现",
+            "MatterGen"
+          ],
+          "en": [
+            "LLM agents",
+            "Crystal discovery",
+            "MatterGen"
+          ]
+        },
+        "links": [
+          {
+            "label": "GitHub",
+            "href": "https://github.com/de-Sitter/LLM-agents-for-crystalls",
+            "icon": "code"
+          }
+        ]
+      },
+      {
+        "no": "P.03",
+        "title": "NGL-AI",
+        "status": true,
+        "desc": {
+          "zh": "面向非全局对数（Non-Global Logarithms）的 AI 建模项目。相关论文提出分层自回归架构 Nested-GPT，用于模拟多重数可变的部分子簇射；仓库目前尚未公开。",
+          "en": "An AI project centered on non-global logarithms. The associated paper introduces Nested-GPT, a hierarchical autoregressive architecture for parton-shower histories with variable multiplicity. The code repository is not yet public."
+        },
+        "meta": "Python · Generative AI",
+        "tags": {
+          "zh": [
+            "生成模型",
+            "部分子簇射",
+            "粒子物理"
+          ],
+          "en": [
+            "Generative models",
+            "Parton showers",
+            "Particle physics"
+          ]
+        },
+        "links": [
+          {
+            "label": "arXiv",
+            "href": "https://arxiv.org/abs/2605.18360",
+            "icon": "arrow-up-right"
+          }
+        ]
+      },
+      {
+        "no": "P.04",
+        "title": "ASFM",
+        "desc": {
+          "zh": "一个多智能体模拟金融市场，用于研究封闭虚拟世界中的涌现行为：价格偏离、共识崩塌、流动性黑洞与 KOL 演化。系统包含多资产限价订单簿、1000 个异质智能体、新闻生成、社交广场，以及 PostgreSQL 与 Celery/Redis 基础设施。",
+          "en": "A multi-agent simulated financial market for studying emergent phenomena—price deviation, consensus collapse, liquidity black holes, and KOL evolution—in a closed virtual world. It couples a long-only limit-order book with 1,000 heterogeneous agents, a stylized news hub, a social plaza, PostgreSQL persistence, and Celery/Redis scheduling."
+        },
+        "meta": "Python · Multi-agent simulation",
+        "tags": {
+          "zh": [
+            "多智能体",
+            "订单簿",
+            "涌现行为"
+          ],
+          "en": [
+            "Multi-agent systems",
+            "Order book",
+            "Emergent behavior"
+          ]
+        },
+        "links": [
+          {
+            "label": "GitHub",
+            "href": "https://github.com/de-Sitter/ASFM",
+            "icon": "code"
+          }
+        ]
+      },
+      {
+        "no": "P.05",
+        "title": "Flight-Simulation",
+        "desc": {
+          "zh": "一个可扩展的六自由度飞行仿真框架：以 Newton–Euler 刚体动力学和 RK4 积分为核心，结合经验气动原型、CFD 数据驱动的插值与混合气动模型，并提供实时输入、GUI、网络接口和 SU2 自动化工具。",
+          "en": "An extensible six-degree-of-freedom flight simulation framework built on Newton–Euler rigid-body dynamics with RK4 integration. It combines an empirical aerodynamic prototype with a CFD-data-driven interpolated and hybrid aerodynamic model, and includes real-time I/O, a GUI, networking, and SU2 automation utilities."
+        },
+        "meta": "Python · 6DOF simulation",
+        "tags": {
+          "zh": [
+            "飞行力学",
+            "CFD",
+            "RK4"
+          ],
+          "en": [
+            "Flight dynamics",
+            "CFD",
+            "RK4"
+          ]
+        },
+        "links": [
+          {
+            "label": "GitHub",
+            "href": "https://github.com/de-Sitter/Flight-Simulation",
+            "icon": "code"
+          }
+        ]
+      }
+    ]
+  },
+  "honors": {
+    "index": "04",
+    "label": {
+      "zh": "荣誉",
+      "en": "Honors"
+    },
+    "heading": {
+      "zh": "荣誉与奖学金",
+      "en": "Honors & awards"
+    },
+    "lead": {
+      "zh": "求学期间获得的部分奖学金、荣誉称号与竞赛奖项。",
+      "en": "Selected scholarships, distinctions, and competitions from my time at Fudan and before."
+    },
+    "groups": [
+      {
+        "icon": "award",
+        "title": {
+          "zh": "奖学金",
+          "en": "Scholarships"
+        },
+        "items": [
+          {
+            "year": "2025–2026",
+            "zh": "华为奖学金",
+            "en": "Huawei Scholarship"
+          },
+          {
+            "year": "2026",
+            "zh": "复旦大学毕业生奖学金二等奖",
+            "en": "Fudan University Graduation Scholarship, Second Prize"
+          },
+          {
+            "year": "2024–2025",
+            "zh": "华泰证券科技奖学金",
+            "en": "Huatai Securities Science & Technology Scholarship"
+          },
+          {
+            "year": "2024–2025",
+            "zh": "复旦大学本科生基础学科奖学金",
+            "en": "Fudan Undergraduate Basic Disciplines Scholarship"
+          },
+          {
+            "year": "2023–2024",
+            "zh": "国家奖学金",
+            "en": "National Scholarship"
+          },
+          {
+            "year": "2023–2024",
+            "zh": "复旦大学本科生基础学科奖学金",
+            "en": "Fudan Undergraduate Basic Disciplines Scholarship"
+          },
+          {
+            "year": "2022–2023",
+            "zh": "复旦大学优秀学生奖学金三等奖",
+            "en": "Fudan University Outstanding Student Scholarship, Third Prize"
+          },
+          {
+            "year": "2022",
+            "zh": "复旦大学新生奖学金",
+            "en": "Fudan University Freshman Scholarship"
+          }
+        ]
+      },
+      {
+        "icon": "sparkles",
+        "title": {
+          "zh": "荣誉与称号",
+          "en": "Distinctions"
+        },
+        "items": [
+          {
+            "year": "2026",
+            "zh": "上海市优秀毕业生",
+            "en": "Shanghai Outstanding Graduate"
+          },
+          {
+            "year": "2026",
+            "zh": "复旦大学 2026 届“毕业生之星”",
+            "en": "Fudan University “Graduate Star,” Class of 2026"
+          },
+          {
+            "year": "2025",
+            "zh": "复旦大学优秀学生标兵",
+            "en": "Fudan University Outstanding Student Model"
+          },
+          {
+            "year": "2025",
+            "zh": "复旦大学优秀共青团员称号",
+            "en": "Fudan University Outstanding Communist Youth League Member"
+          },
+          {
+            "year": "2025",
+            "zh": "复旦大学物理学系“基础学科拔尖学生培养计划”荣誉学生",
+            "en": "Honor Student, Top-Notch Student Training Program in Basic Disciplines, Department of Physics"
+          },
+          {
+            "year": "2024",
+            "zh": "复旦大学优秀学生称号",
+            "en": "Fudan University Outstanding Student"
+          },
+          {
+            "year": "2023 · 2024",
+            "zh": "复旦大学物理学系荣誉学生",
+            "en": "Department of Physics Honor Student"
+          }
+        ]
+      },
+      {
+        "icon": "flask",
+        "title": {
+          "zh": "竞赛与研究",
+          "en": "Competitions & research"
+        },
+        "items": [
+          {
+            "year": "2024 · 2025",
+            "zh": "丘成桐全国大学生数学竞赛数学物理部分优胜奖",
+            "en": "Merit Award, Mathematics/Physics Track, Shing-Tung Yau College Student Mathematics Competitions"
+          },
+          {
+            "year": "2024",
+            "zh": "主持国家自然科学基金青年基础研究基金项目",
+            "en": "Principal Investigator, NSFC Youth Basic Research Fund Project"
+          },
+          {
+            "year": "2024",
+            "zh": "主持复旦大学曦源项目",
+            "en": "Principal Investigator, Fudan University Xiyuan Project"
+          },
+          {
+            "year": "2022",
+            "zh": "全国大学生数学竞赛上海赛区二等奖",
+            "en": "Second Prize, Shanghai Division, Chinese Mathematics Competitions for College Students"
+          },
+          {
+            "year": "2021",
+            "zh": "第 38 届全国中学生物理竞赛决赛铜牌",
+            "en": "Bronze Medal, 38th Chinese Physics Olympiad Final"
+          }
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "index": "05",
+    "label": {
+      "zh": "联系",
+      "en": "Contact"
+    },
+    "kicker": {
+      "zh": "保持联系",
+      "en": "Get in touch"
+    },
+    "heading": {
+      "zh": "欢迎交流。",
+      "en": "Let’s talk."
+    },
+    "text": {
+      "zh": "无论是研究合作、学术讨论，还是关于 Physics × AI 的想法，都欢迎写信给我。",
+      "en": "Whether it is a research collaboration, an academic question, or an idea about Physics × AI, I would be glad to hear from you."
+    },
+    "email": "haozheshi869@gmail.com",
+    "place": {
+      "zh": "复旦大学物理学系 · 上海",
+      "en": "Department of Physics, Fudan University · Shanghai"
+    },
+    "links": [
+      {
+        "label": "GitHub",
+        "href": "https://github.com/de-Sitter",
+        "icon": "code"
+      },
+      {
+        "label": "ORCID",
+        "href": "https://orcid.org/0009-0004-8513-8910",
+        "icon": "id-card"
+      }
+    ]
+  }
+}
