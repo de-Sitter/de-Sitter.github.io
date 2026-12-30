@@ -149,8 +149,8 @@ def build_header() -> str:
     </nav>
     <div class="header-actions">
       <div class="lang-toggle" role="group" {aria_i18n(UI["languageGroup"])}>
-        <button type="button" data-set-lang="zh" aria-label="中文" aria-pressed="false">中</button>
         <button type="button" data-set-lang="en" aria-label="English" aria-pressed="true">EN</button>
+        <button type="button" data-set-lang="zh" aria-label="中文" aria-pressed="false">中</button>
       </div>
       <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" {aria_i18n(UI["menuLabel"])}>
         <span class="menu-icon menu-open">{icon("menu")}</span>
