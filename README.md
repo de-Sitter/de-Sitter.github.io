@@ -17,6 +17,8 @@ python -m http.server 4783
 - 中文：http://127.0.0.1:4783/?lang=zh
 - English：http://127.0.0.1:4783/?lang=en
 
+如果命令行里没有可用的 Python，也可以直接双击项目根目录的 `index.html` 在浏览器中查看，不需要启动服务器。
+
 完成后按 `Ctrl+C` 关闭服务器。
 
 ## 目录结构
@@ -28,6 +30,7 @@ python -m http.server 4783
 ├── robots.txt
 ├── sitemap.xml
 ├── .nojekyll                # 告诉 GitHub Pages 不要用 Jekyll 处理
+├── rebuild.cmd              # Windows 快捷构建脚本（双击即可）
 ├── assets/
 │   ├── css/style.css        # 样式与响应式布局
 │   ├── js/main.js           # 语言切换、移动端菜单、导航高亮
@@ -42,14 +45,12 @@ python -m http.server 4783
 
 所有文字与条目都在 `site.json` 中。需要修改时：
 
-1. 编辑 `site.json`（中文与英文内容都要保留）。
-2. 运行构建脚本，重新生成 `index.html`、`robots.txt` 与 `sitemap.xml`：
+1. 用 VS Code 或记事本打开 `site.json`，修改后保存（中文与英文内容都要保留）。
+2. 重新生成页面：
+   - **最简单：** 双击项目根目录的 `rebuild.cmd`。脚本会自动寻找可用的 Python，生成完成后按任意键关闭窗口。
+   - **命令行：** 在项目目录中运行 `python tools/build.py`。如果系统提示找不到 `python`，直接改用双击 `rebuild.cmd`。
 
-```bash
-python tools/build.py
-```
-
-3. 在本地浏览器中刷新预览，确认中文与英文两种模式。
+3. 刷新浏览器预览，确认中文与英文两种模式。
 
 更新时可以参考以下约定：
 
