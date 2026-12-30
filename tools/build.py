@@ -186,10 +186,13 @@ def orbit_art() -> str:
 def build_hero() -> str:
     hero = DATA["hero"]
     fig = hero["figure"]
+    angles = ["225deg", "315deg", "45deg", "135deg"]
     chips = "".join(
-        f'<span class="figure-chip chip-{i + 1}"><span class="chip-dot" aria-hidden="true"></span>'
+        f'<div class="electron" style="--angle: {angles[i]}"><div class="electron-spin">'
+        f'<span class="figure-chip"><span class="chip-dot" aria-hidden="true"></span>'
         f'{lang_tag({"zh": fig["chips"]["zh"][i], "en": fig["chips"]["en"][i]})}</span>'
-        for i in range(3)
+        f'</div></div>'
+        for i in range(len(angles))
     )
     github_link = f'<a class="text-link" href="https://github.com/de-Sitter" {external_attrs()}>{icon("code")}<span>GitHub</span>{new_tab_hint()}</a>'
     orcid_link = f'<a class="text-link" href="https://orcid.org/0009-0004-8513-8910" {external_attrs()}>{icon("id-card")}<span>ORCID</span>{new_tab_hint()}</a>'
@@ -219,14 +222,15 @@ def build_hero() -> str:
     <div class="hero-figure">
       <figure class="figure-card">
         <div class="figure-top"><span>{esc(fig["topLeft"])}</span><span>{esc(fig["topRight"])}</span></div>
-        <div class="orbit-stage">
-          {orbit_art()}
-          <div class="avatar-ring">
-            <img src="assets/img/avatar.jpg" width="460" height="460" {alt_i18n(fig["alt"])} loading="eager" decoding="async" fetchpriority="high">
+        <div class="figure-stage">
+          <div class="orbit-stage">
+            {orbit_art()}
+            <div class="avatar-ring">
+              <img src="assets/img/avatar.jpg" width="460" height="460" {alt_i18n(fig["alt"])} loading="eager" decoding="async" fetchpriority="high">
+            </div>
           </div>
-          {chips}
+          <div class="electron-layer">{chips}</div>
         </div>
-        <figcaption class="figure-caption">{lang_tag(fig["caption"])}</figcaption>
         <div class="figure-bottom"><span>{esc(fig["bottomLeft"])}</span><span>{esc(fig["bottomRight"])}</span></div>
       </figure>
     </div>

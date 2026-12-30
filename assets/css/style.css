@@ -537,13 +537,21 @@ html[data-lang="en"] .hero-lead { line-height: 1.78; }
   padding-top: 12px;
   border-top: 1px solid var(--line-soft);
 }
+.figure-stage {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  container-name: orbit;
+  container-type: inline-size;
+}
 .orbit-stage {
   position: relative;
   display: grid;
   place-items: center;
+  width: 100%;
   aspect-ratio: 1.1 / 1;
-  margin: 0 auto;
-  max-width: 480px;
+  margin: 0;
 }
 .orbits {
   position: absolute;
@@ -597,48 +605,38 @@ html[data-lang="en"] .hero-lead { line-height: 1.78; }
   background: #0b1730;
 }
 
-.figure-chip {
-  position: absolute;
+.electron-layer {
+  position: relative;
   z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 15px;
+}
+.electron,
+.electron-spin { display: block; }
+.figure-chip {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  padding: 7px 11px;
+  gap: 6px;
+  padding: 6px 10px;
   color: var(--ink);
-  background: rgba(251, 249, 244, 0.93);
+  background: rgba(251, 249, 244, 0.94);
   border: 1px solid var(--line);
   border-radius: 999px;
   box-shadow: 0 6px 18px rgba(19, 33, 61, 0.07);
-  font-size: 11px;
+  font-size: 10.5px;
   font-weight: 700;
   line-height: 1.4;
   white-space: nowrap;
 }
 .chip-dot {
-  width: 5px;
-  height: 5px;
+  width: 4.5px;
+  height: 4.5px;
   flex: 0 0 auto;
   border-radius: 50%;
   background: var(--teal);
-}
-.chip-1 { top: 12%; left: 1%; }
-.chip-2 { top: 42%; right: 0; }
-.chip-3 { bottom: 10%; left: 4%; }
-.figure-caption {
-  position: relative;
-  z-index: 2;
-  margin: 5px 4px 0;
-  color: var(--ink-2);
-  font-family: var(--serif);
-  font-size: 13px;
-  font-style: italic;
-  line-height: 1.5;
-  text-align: center;
-}
-html[data-lang="zh"] .figure-caption {
-  font-family: var(--sans);
-  font-style: normal;
-  font-size: 12px;
 }
 
 /* Facts strip -------------------------------------------------------------- */
@@ -1787,7 +1785,6 @@ html[data-lang="zh"] .contact-main h2 {
 }
 
 @media (max-width: 620px) {
-  .figure-chip { display: none; }
   .avatar-ring { width: 55%; }
   .orbit-stage { aspect-ratio: 1.08 / 1; }
   .hero-role { margin-top: 21px; padding-top: 16px; }
@@ -1828,6 +1825,60 @@ html[data-lang="zh"] .contact-main h2 {
   .header-inner { gap: 12px; }
   .pub-foot { align-items: flex-start; flex-direction: column; }
   .footer-inner { align-items: flex-start; flex-direction: column; }
+}
+
+/* On a large enough atom stage the four labels become orbiting electrons.
+   The parent layer carries them around the nucleus; the nested spinner and
+   the chip's negative angle keep each label upright and readable. */
+@container orbit (min-width: 452px) {
+  .orbit-stage { aspect-ratio: 1.1 / 1; }
+  .avatar-ring {
+    z-index: 3;
+    width: 40%;
+    box-shadow:
+      0 0 0 12px rgba(251, 249, 244, 0.28),
+      0 24px 46px rgba(15, 32, 70, 0.26);
+  }
+  .electron-layer {
+    position: absolute;
+    inset: 0;
+    display: block;
+    margin: 0;
+    pointer-events: none;
+    transform-origin: 50% 50%;
+    animation: orbit-spin 46s linear infinite;
+  }
+  .electron {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    transform: rotate(var(--angle)) translateX(35cqw);
+  }
+  .electron-spin {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    transform-origin: 0 0;
+    animation: orbit-spin-reverse 46s linear infinite;
+  }
+  .figure-chip {
+    position: absolute;
+    top: 0;
+    left: 0;
+    gap: 4px;
+    padding: 4px 7px;
+    background: rgba(251, 249, 244, 0.97);
+    box-shadow: 0 6px 16px rgba(19, 33, 61, 0.11);
+    font-size: 9.5px;
+    transform: translate(-50%, -50%) rotate(calc(-1 * var(--angle)));
+  }
+  .chip-dot { width: 4px; height: 4px; }
+  .figure-stage:hover .electron-layer,
+  .figure-stage:hover .electron-spin { animation-play-state: paused; }
 }
 
 @media (prefers-reduced-motion: reduce) {

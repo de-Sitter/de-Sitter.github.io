@@ -101,7 +101,7 @@
       "en": "Theoretical physics · AI for Science"
     },
     "lead": {
-      "zh": "我在复旦大学物理学系攻读博士学位，师从龚新高院士，研究兴趣横跨电子结构、超导与强关联体系、开放量子系统，以及面向物理的机器学习。希望将物理学的理论与计算方法，与人工智能的应用相结合，共同推进物理学和人工智能领域重大问题的解决，实现 Physics AI 的新范式。",
+      "zh": "现为复旦大学物理学系博士研究生，师从龚新高院士。研究兴趣为电子结构、超导与强关联体系、开放量子系统，以及面向物理的机器学习等。希望将物理学的理论与计算方法，与人工智能的应用相结合，共同推进物理学和人工智能领域重大问题的解决，实现 Physics AI 的新范式。",
       "en": "I am a Ph.D. student in the Department of Physics at Fudan University, advised by Prof. Xin-Gao Gong. My interests span electronic structure, superconductivity and strongly correlated systems, open quantum systems, and machine learning for physics. I hope to combine the theoretical and computational methods of physics with applications of artificial intelligence—advancing solutions to major problems in both physics and AI and realizing a new paradigm of Physics AI."
     },
     "primaryCta": {
@@ -122,18 +122,16 @@
       "chips": {
         "zh": [
           "电子结构",
+          "超导与强关联",
           "开放量子系统",
           "AI for Science"
         ],
         "en": [
           "Electronic structure",
+          "Superconductivity",
           "Open quantum systems",
           "AI for Science"
         ]
-      },
-      "caption": {
-        "zh": "从量子物质到机器学习的研究视野。",
-        "en": "A research horizon from quantum matter to machine learning."
       },
       "bottomLeft": "de-Sitter",
       "bottomRight": "Shanghai · 31.30°N"
@@ -185,7 +183,7 @@
       "en": "From quantum matter\nto Physics AI"
     },
     "lead": {
-      "zh": "我的研究从量子多体的电子结构出发，延伸到超导、开放量子系统与机器学习，尝试在物理规律和数据驱动之间建立更紧密的联系。",
+      "zh": "研究方向从量子多体的电子结构出发，延伸到超导、开放量子系统与机器学习，尝试在物理规律和数据驱动之间建立更紧密的联系。",
       "en": "My research starts from the electronic structure of quantum matter and extends to superconductivity, open quantum systems, and machine learning—seeking a tighter connection between physical laws and data-driven models."
     },
     "cards": [
@@ -787,8 +785,8 @@
           },
           {
             "year": "2024",
-            "zh": "主持国家自然科学基金青年基础研究基金项目",
-            "en": "Principal Investigator, NSFC Youth Basic Research Fund Project"
+            "zh": "主持国家自然科学基金青年学生基础研究项目",
+            "en": "Principal Investigator, NSFC Youth Student Basic Research Project"
           },
           {
             "year": "2024",
@@ -820,7 +818,7 @@
       "en": "In the media"
     },
     "lead": {
-      "zh": "来自复旦大学和媒体的四篇报道，记录了我在学习、科研与成长路上的一些片段。",
+      "zh": "来自复旦大学和媒体的四篇报道，记录了他在学习、科研与成长路上的一些片段。",
       "en": "Four features from Fudan and the media on research, learning, and the path between them."
     },
     "items": [
@@ -925,7 +923,7 @@
       "en": "Let’s talk!"
     },
     "text": {
-      "zh": "无论是研究合作、学术讨论，还是关于 Physics × AI 的想法，都欢迎向我发送邮件！",
+      "zh": "无论是研究合作、学术讨论，还是关于 Physics × AI 的想法，都欢迎发送邮件交流！",
       "en": "Whether it is a research collaboration, an academic question, or an idea about Physics × AI, feel free to send me an email!"
     },
     "email": "haozheshi869@gmail.com",
