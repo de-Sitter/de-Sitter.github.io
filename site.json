@@ -588,25 +588,29 @@
       {
         "no": "P.03",
         "title": "NGL-AI",
-        "status": true,
         "desc": {
-          "zh": "面向非全局对数（Non-Global Logarithms）的 AI 建模项目。相关论文提出分层自回归架构 Nested-GPT，用于模拟多重数可变的部分子簇射；仓库目前尚未公开。",
-          "en": "An AI project centered on non-global logarithms. The associated paper introduces Nested-GPT, a hierarchical autoregressive architecture for parton-shower histories with variable multiplicity. The code repository is not yet public."
+          "zh": "Nested-GPT 粒子簇射生成的代码仓库，包含分层自回归 Transformer 与 Flow Matching Transformer 基线两个 PyTorch 实现。外层 Transformer 对粒子序列自回归、内层 GRU 生成离散运动学特征；训练数据与检查点未随仓库提供。",
+          "en": "Code for Nested-GPT particle-shower generation: two PyTorch models—a hierarchical autoregressive Transformer with an outer Transformer over particles and an inner GRU over discretized kinematics, and a flow-matching Transformer baseline. Training data and checkpoints are not bundled."
         },
-        "meta": "Python · Generative AI",
+        "meta": "Python · PyTorch · Research code",
         "tags": {
           "zh": [
-            "生成模型",
-            "部分子簇射",
-            "粒子物理"
+            "PyTorch",
+            "自回归生成",
+            "粒子簇射"
           ],
           "en": [
-            "Generative models",
-            "Parton showers",
-            "Particle physics"
+            "PyTorch",
+            "Autoregressive generation",
+            "Parton showers"
           ]
         },
         "links": [
+          {
+            "label": "GitHub",
+            "href": "https://github.com/de-Sitter/NGL-AI",
+            "icon": "code"
+          },
           {
             "label": "arXiv",
             "href": "https://arxiv.org/abs/2605.18360",
