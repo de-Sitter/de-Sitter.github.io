@@ -49,6 +49,10 @@
     "codeNotPublic": {
       "zh": "代码暂未公开",
       "en": "Code not yet public"
+    },
+    "readCoverage": {
+      "zh": "阅读报道",
+      "en": "Read article"
     }
   },
   "nav": [
@@ -71,6 +75,11 @@
       "id": "honors",
       "zh": "荣誉",
       "en": "Honors"
+    },
+    {
+      "id": "press",
+      "zh": "报道",
+      "en": "Press"
     },
     {
       "id": "contact",
@@ -259,7 +268,7 @@
         "en": "Research vision"
       },
       "text": {
-        "zh": "致力于让人工智能进入真实的物理世界，学习自然界真实的物理规律；同时让人工智能成为连接物理学理论与实验的接口，将实验信息与理论框架深度融合，不断逼近自然的真理。",
+        "zh": "致力于让人工智能进入真实的物理世界，学习自然界真实的物理规律；同时让人工智能成为连接物理学理论与实验的接口，将实验信息与理论框架深度融合，不断逼近自然真理。",
         "en": "I aim to bring artificial intelligence into the real physical world so that it can learn the actual laws of nature—and to make AI an interface between physical theory and experiment, deeply integrating experimental information with theoretical frameworks to move closer to nature’s truth."
       }
     }
@@ -800,8 +809,109 @@
       }
     ]
   },
-  "contact": {
+  "press": {
     "index": "05",
+    "label": {
+      "zh": "报道",
+      "en": "Press"
+    },
+    "heading": {
+      "zh": "媒体与报道",
+      "en": "In the media"
+    },
+    "lead": {
+      "zh": "来自复旦大学和媒体的四篇报道，记录了我在学习、科研与成长路上的一些片段。",
+      "en": "Four features from Fudan and the media on research, learning, and the path between them."
+    },
+    "items": [
+      {
+        "source": {
+          "zh": "复旦大学新闻网",
+          "en": "Fudan News"
+        },
+        "date": "2026.02.09",
+        "icon": "newspaper",
+        "kind": {
+          "zh": "人物报道",
+          "en": "Profile"
+        },
+        "title": {
+          "zh": "【优秀学生标兵】施昊哲：拿下“国自然”，他说学物理是一辈子的事",
+          "en": "Outstanding Student Pacesetter | Haozhe Shi: Studying physics is a lifelong pursuit"
+        },
+        "summary": {
+          "zh": "复旦大学新闻网的人物报道，讲述他从强基计划、本科早期科研到主持国家自然科学基金青年学生项目，以及把物理当作一生志业的思考。",
+          "en": "A Fudan News profile following his path from the Strong Foundation Program and early undergraduate research to leading a national student research grant—and treating physics as a lifelong pursuit."
+        },
+        "href": "https://www.fudan.edu.cn/2026/0209/c24a148228/page.htm"
+      },
+      {
+        "source": {
+          "zh": "复旦大学党委学生工作部",
+          "en": "Fudan University Student Affairs"
+        },
+        "date": "2026.06.11",
+        "icon": "sparkles",
+        "kind": {
+          "zh": "人物报道",
+          "en": "Profile"
+        },
+        "title": {
+          "zh": "毕业生之星丨施昊哲：四载推星演宙，真理毕生追求",
+          "en": "Graduation Star | Haozhe Shi: Four years of star-chasing, a lifetime in pursuit of truth"
+        },
+        "summary": {
+          "zh": "一篇毕业生人物报道，回顾他四年的本科时光：挑战高阶课程、在高能理论与 AI 交叉方向开展研究，并入选复旦大学“卓博计划”继续攻读博士学位。",
+          "en": "A profile of his four undergraduate years—stretching himself with advanced courses, exploring the intersection of high-energy theory and AI, and continuing as a Ph.D. student in Fudan's ZhuoBo program."
+        },
+        "href": "https://www.stuaff.fudan.edu.cn/f1/f4/c53575a782836/page.htm"
+      },
+      {
+        "source": {
+          "zh": "搜狐（转载）",
+          "en": "Sohu (reprint)"
+        },
+        "date": "2026.08.01",
+        "icon": "globe",
+        "kind": {
+          "zh": "校友风采",
+          "en": "Alumni feature"
+        },
+        "title": {
+          "zh": "校友风采丨复旦大学“毕业生之星”施昊哲：逐光探宙寻真理，初心不负少年时",
+          "en": "Alumni Spotlight | Fudan 'Graduation Star' Haozhe Shi: Chasing light across the cosmos, true to the aspirations of his youth"
+        },
+        "summary": {
+          "zh": "一篇校友风采报道，讲述他从中学时代对物理的兴趣，到在复旦投身物理与 AI 交叉研究，并获评“毕业生之星”的成长故事。",
+          "en": "An alumni feature tracing his interest in physics from his school years to research at the intersection of physics and AI at Fudan, and his recognition as a “Graduation Star.”"
+        },
+        "href": "https://www.sohu.com/a/1057626548_121124303"
+      },
+      {
+        "source": {
+          "zh": "FDU云里悟理（微信公众号）",
+          "en": "FDU云里悟理 · WeChat"
+        },
+        "date": "2026.12.16",
+        "icon": "wechat",
+        "kind": {
+          "zh": "人物访谈",
+          "en": "Interview"
+        },
+        "title": {
+          "zh": "正道有约 · 领航丨访物理学系2022级本科生、2026级“卓博计划”直博生施昊哲",
+          "en": "The Right Path · Navigating | In conversation with Haozhe Shi, 2022 physics undergraduate and 2026 ZhuoBo direct-entry Ph.D. student"
+        },
+        "summary": {
+          "zh": "FDU云里悟理推出的人物访谈，对话物理学系 2022 级本科生、2026 级“卓博计划”直博生施昊哲。",
+          "en": "An FDU云里悟理 interview with Haozhe Shi, who entered the Department of Physics in 2022 and is a 2026 ZhuoBo direct-entry Ph.D. student."
+        },
+        "href": "https://mp.weixin.qq.com/s/AKo7frEQgw_7oPLdQtqQew"
+      }
+    ]
+  },
+  "contact": {
+    "index": "06",
     "label": {
       "zh": "联系",
       "en": "Contact"
@@ -833,6 +943,14 @@
         "label": "ORCID",
         "href": "https://orcid.org/0009-0004-8513-8910",
         "icon": "id-card"
+      },
+      {
+        "label": {
+          "zh": "知乎",
+          "en": "Zhihu"
+        },
+        "href": "https://www.zhihu.com/people/3-94-22-82",
+        "icon": "zhihu"
       }
     ]
   }

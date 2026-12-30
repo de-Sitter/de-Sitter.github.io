@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import html
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -33,6 +34,10 @@ ICONS = {
     "map-pin": '<path d="M12 21s7-5.3 7-11a7 7 0 1 0-14 0c0 5.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/>',
     "file-text": '<path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 16h5"/>',
     "lock": '<rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15" r="1" fill="currentColor" stroke="none"/>',
+    "newspaper": '<path d="M5 4h12a1 1 0 0 1 1 1v15H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="M18 8h2a1 1 0 0 1 1 1v9a2 2 0 0 1-2 2h-1"/><path d="M7 8h7M7 11h7M7 14h4"/>',
+    "wechat": '<path d="M9.3 4.6c-4 0-7.1 2.6-7.1 5.9 0 1.8 1 3.4 2.6 4.5L4 17.8l3-1.4c.7.2 1.5.3 2.3.3 4 0 7.1-2.6 7.1-5.9s-3.1-6.2-7.1-6.2z"/><path d="M15 9.7c3.7 0 6.7 2.4 6.7 5.4 0 1.6-.9 3-2.3 4l.6 2.4-2.6-1.2c-.7.2-1.6.4-2.4.4-3.7 0-6.7-2.3-6.7-5.3 0-.8.2-1.5.5-2.2"/>',
+    "globe": '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.5 4 5.5 4 9s-1.4 6.5-4 9c-2.6-2.5-4-5.5-4-9s1.4-6.5 4-9z"/>',
+    "zhihu": '<path d="M5 4.5h14a2 2 0 0 1 2 2v8.5a2 2 0 0 1-2 2h-6.5L8 20.5v-3.5H5a2 2 0 0 1-2-2V6.5a2 2 0 0 1 2-2z"/><path d="M8 9h8M8 12.5h5"/>',
 }
 
 
@@ -60,6 +65,12 @@ def lang_list(obj: dict[str, list[str]], cls: str) -> str:
         f'<ul class="{cls} lang-zh" lang="zh-CN">{zh}</ul>'
         f'<ul class="{cls} lang-en" lang="en">{en}</ul>'
     )
+
+
+def link_label(label: object) -> str:
+    if isinstance(label, dict):
+        return lang_tag(label)
+    return esc(label)
 
 
 def lang_block_text(obj: dict[str, str], tag: str, cls: str) -> str:
@@ -182,6 +193,7 @@ def build_hero() -> str:
     )
     github_link = f'<a class="text-link" href="https://github.com/de-Sitter" {external_attrs()}>{icon("code")}<span>GitHub</span>{new_tab_hint()}</a>'
     orcid_link = f'<a class="text-link" href="https://orcid.org/0009-0004-8513-8910" {external_attrs()}>{icon("id-card")}<span>ORCID</span>{new_tab_hint()}</a>'
+    zhihu_link = f'<a class="text-link" href="https://www.zhihu.com/people/3-94-22-82" {external_attrs()}>{icon("zhihu")}<span>{lang_tag({"zh": "知乎", "en": "Zhihu"})}</span>{new_tab_hint()}</a>'
     return f'''
 <section class="hero" id="hero" aria-labelledby="hero-title">
   <div class="container hero-grid">
@@ -201,6 +213,7 @@ def build_hero() -> str:
       <div class="hero-socials">
         {github_link}
         {orcid_link}
+        {zhihu_link}
       </div>
     </div>
     <div class="hero-figure">
@@ -445,10 +458,41 @@ def build_honors() -> str:
 </section>'''
 
 
+def build_press() -> str:
+    sec = DATA["press"]
+    cards = []
+    for item in sec["items"]:
+        cards.append(f'''
+<article class="press-card">
+  <div class="press-top">
+    <span class="press-icon">{icon(item["icon"])}</span>
+    <div class="press-meta">
+      <span class="press-source">{lang_tag(item["source"])}</span>
+      <span class="press-kind">{lang_tag(item["kind"])}</span>
+    </div>
+    <span class="press-date">{esc(item["date"])}</span>
+  </div>
+  <h3 class="press-title">{lang_tag(item["title"])}</h3>
+  <p class="press-summary">{lang_tag(item["summary"])}</p>
+  <div class="press-foot">
+    <a class="pub-link" href="{esc(item["href"])}" {external_attrs()}>{icon("arrow-up-right")}<span>{lang_tag(UI["readCoverage"])}</span>{new_tab_hint()}</a>
+  </div>
+</article>''')
+    return f'''
+<section class="section section-press" id="press" aria-labelledby="press-title">
+  <div class="container">
+    {section_head(sec, "press-title")}
+    <div class="press-grid">
+      {"".join(cards)}
+    </div>
+  </div>
+</section>'''
+
+
 def build_contact() -> str:
     sec = DATA["contact"]
     links = "".join(
-        f'<a class="contact-link" href="{esc(link["href"])}" {external_attrs()}>{icon(link["icon"])}<span>{esc(link["label"])}</span>{new_tab_hint()}</a>'
+        f'<a class="contact-link" href="{esc(link["href"])}" {external_attrs()}>{icon(link["icon"])}<span>{link_label(link["label"])}</span>{new_tab_hint()}</a>'
         for link in sec["links"]
     )
     return f'''
@@ -523,7 +567,7 @@ def build_page() -> str:
         "(s==='en'||s==='zh')?s:'en';if(l==='zh'){document.documentElement.dataset.lang='zh';"
         "document.documentElement.lang='zh-CN';}}catch(e){}})();</script>"
     )
-    return f'''<!DOCTYPE html>
+    page = f'''<!DOCTYPE html>
 <html lang="en" data-lang="en">
 <head>
   <meta charset="utf-8">
@@ -565,6 +609,7 @@ def build_page() -> str:
     {build_publications()}
     {build_projects()}
     {build_honors()}
+    {build_press()}
     {build_contact()}
   </main>
   {build_footer()}
@@ -572,6 +617,7 @@ def build_page() -> str:
 </body>
 </html>
 '''
+    return re.sub(r"(?m)^[ \t]+$", "", page)
 
 
 def main() -> None:
