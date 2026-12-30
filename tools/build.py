@@ -395,13 +395,14 @@ def build_projects() -> str:
   </div>
 </article>''')
         else:
+            head = (
+                f'<div class="project-head"><h3 class="project-title">{esc(project["title"])}</h3>'
+                f'{status}</div>'
+            )
             cards.append(f'''
 <article class="project">
   {kicker}
-  <div class="project-head">
-    <h3 class="project-title">{esc(project["title"])}</h3>
-    {status}
-  </div>
+  {head}
   {desc}
   {tags}
   {foot}
