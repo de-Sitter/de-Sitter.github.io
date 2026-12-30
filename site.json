@@ -9,7 +9,7 @@
       "zh": "施昊哲，复旦大学物理学系博士研究生，师从龚新高院士。研究兴趣包括面向电子结构哈密顿量的图神经网络、超导与强关联体系、开放量子系统，以及 Physics AI。",
       "en": "Haozhe Shi is a Ph.D. student in the Department of Physics at Fudan University, advised by Prof. Xin-Gao Gong. His research spans graph neural networks for electronic-structure Hamiltonians, superconductivity and strongly correlated systems, open quantum systems, and Physics AI."
     },
-    "ogTitle": "Haozhe Shi — Physics × AI at Fudan University",
+    "ogTitle": "Haozhe Shi · Physics × AI at Fudan University",
     "ogDescription": "Ph.D. student in Physics at Fudan University, working at the intersection of theoretical and computational physics and artificial intelligence.",
     "lastModified": "2026-12-30"
   },
@@ -102,7 +102,7 @@
     },
     "lead": {
       "zh": "现为复旦大学物理学系博士研究生，师从龚新高院士。研究兴趣为电子结构、超导与强关联体系、开放量子系统，以及面向物理的机器学习等。希望将物理学的理论与计算方法，与人工智能的应用相结合，共同推进物理学和人工智能领域重大问题的解决，实现 Physics AI 的新范式。",
-      "en": "I am a Ph.D. student in the Department of Physics at Fudan University, advised by Prof. Xin-Gao Gong. My interests span electronic structure, superconductivity and strongly correlated systems, open quantum systems, and machine learning for physics. I hope to combine the theoretical and computational methods of physics with applications of artificial intelligence—advancing solutions to major problems in both physics and AI and realizing a new paradigm of Physics AI."
+      "en": "I am a Ph.D. student in the Department of Physics at Fudan University, advised by Prof. Xin-Gao Gong. My interests span electronic structure, superconductivity and strongly correlated systems, open quantum systems, and machine learning for physics. I hope to combine the theoretical and computational methods of physics with applications of artificial intelligence, advancing solutions to major problems in both physics and AI and realizing a new paradigm of Physics AI."
     },
     "primaryCta": {
       "zh": "探索研究",
@@ -184,7 +184,7 @@
     },
     "lead": {
       "zh": "研究方向从量子多体的电子结构出发，延伸到超导、开放量子系统与机器学习，尝试在物理规律和数据驱动之间建立更紧密的联系。",
-      "en": "My research starts from the electronic structure of quantum matter and extends to superconductivity, open quantum systems, and machine learning—seeking a tighter connection between physical laws and data-driven models."
+      "en": "My research starts from the electronic structure of quantum matter and extends to superconductivity, open quantum systems, and machine learning, seeking a tighter connection between physical laws and data-driven models."
     },
     "cards": [
       {
@@ -267,7 +267,7 @@
       },
       "text": {
         "zh": "致力于让人工智能进入真实的物理世界，学习自然界真实的物理规律；同时让人工智能成为连接物理学理论与实验的接口，将实验信息与理论框架深度融合，不断逼近自然真理。",
-        "en": "I aim to bring artificial intelligence into the real physical world so that it can learn the actual laws of nature—and to make AI an interface between physical theory and experiment, deeply integrating experimental information with theoretical frameworks to move closer to nature’s truth."
+        "en": "I aim to bring artificial intelligence into the real physical world, enabling it to learn the actual laws of nature, and to make AI an interface between physical theory and experiment that deeply integrates experimental information with theoretical frameworks to move closer to nature’s truth."
       }
     }
   },
@@ -317,7 +317,7 @@
         ],
         "summary": {
           "zh": "通过恢复螺旋位错群的精确代数，揭示其潜藏的对称性约束；将此方法用于 GaN，得到能带连接关系与偏振分辨跃迁的选择定则，并表明位错芯的压电效应会显著抑制辐射复合，使非辐射俘获占据主导。",
-          "en": "Restoring the exact algebra of the screw-dislocation group reveals hidden symmetry constraints on the electronic structure. Applied to GaN, the approach yields band-connectivity constraints and polarization-resolved selection rules, and shows that a piezoelectric effect at the dislocation core suppresses radiative recombination—leaving nonradiative capture dominant."
+          "en": "Restoring the exact algebra of the screw-dislocation group reveals hidden symmetry constraints on the electronic structure. Applied to GaN, the approach yields band-connectivity constraints and polarization-resolved selection rules, and shows that a piezoelectric effect at the dislocation core suppresses radiative recombination, leaving nonradiative capture dominant."
         },
         "topics": {
           "zh": [
@@ -500,7 +500,7 @@
     },
     "lead": {
       "zh": "把研究中的方法写成可复用的代码，也用智能体与模拟探索物理之外的计算问题。",
-      "en": "Research methods turned into reusable code—plus side explorations in agent-based simulation and computational modeling."
+      "en": "Research methods turned into reusable code, extending into side explorations in agent-based simulation and computational modeling."
     },
     "items": [
       {
@@ -509,7 +509,7 @@
         "title": "pinning_algorithm",
         "desc": {
           "zh": "超导涡旋钉扎论文的开源代码。面向任意点缺陷，将缺陷分辨的 DFT/Wannier 电子结构与有限盒投影 Bogoliubov–de Gennes 计算结合，评估基本涡旋钉扎能与力；仓库包含严格的生产流程、测试与归档的论文数据。",
-          "en": "Open-source code for the vortex-pinning paper. A material-independent workflow that combines defect-resolved DFT/Wannier electronic structure with finite-box projected Bogoliubov–de Gennes calculations to evaluate elementary vortex pinning energies and forces—with strict production validation, tests, and archived paper data."
+          "en": "Open-source code for the vortex-pinning paper. A material-independent workflow that combines defect-resolved DFT/Wannier electronic structure with finite-box projected Bogoliubov–de Gennes calculations to evaluate elementary vortex pinning energies and forces, providing strict production validation, tests, and archived paper data."
         },
         "meta": "Python · MIT License",
         "tags": {
@@ -577,7 +577,7 @@
         "title": "NGL-AI",
         "desc": {
           "zh": "Nested-GPT 粒子簇射生成的代码仓库，包含分层自回归 Transformer 与 Flow Matching Transformer 基线两个 PyTorch 实现。外层 Transformer 对粒子序列自回归、内层 GRU 生成离散运动学特征；训练数据与检查点未随仓库提供。",
-          "en": "Code for Nested-GPT particle-shower generation: two PyTorch models—a hierarchical autoregressive Transformer with an outer Transformer over particles and an inner GRU over discretized kinematics, and a flow-matching Transformer baseline. Training data and checkpoints are not bundled."
+          "en": "Code for Nested-GPT particle-shower generation: a hierarchical autoregressive Transformer with an outer Transformer over particles and an inner GRU over discretized kinematics, together with a flow-matching Transformer baseline. Training data and checkpoints are not bundled."
         },
         "meta": "Python · PyTorch · Research code",
         "tags": {
@@ -610,7 +610,7 @@
         "title": "ASFM",
         "desc": {
           "zh": "一个多智能体模拟金融市场，用于研究封闭虚拟世界中的涌现行为：价格偏离、共识崩塌、流动性黑洞与 KOL 演化。系统包含多资产限价订单簿、1000 个异质智能体、新闻生成、社交广场，以及 PostgreSQL 与 Celery/Redis 基础设施。",
-          "en": "A multi-agent simulated financial market for studying emergent phenomena—price deviation, consensus collapse, liquidity black holes, and KOL evolution—in a closed virtual world. It couples a long-only limit-order book with 1,000 heterogeneous agents, a stylized news hub, a social plaza, PostgreSQL persistence, and Celery/Redis scheduling."
+          "en": "A multi-agent simulated financial market for studying emergent phenomena in a closed virtual world, including price deviation, consensus collapse, liquidity black holes, and KOL evolution. It couples a long-only limit-order book with 1,000 heterogeneous agents, a stylized news hub, a social plaza, PostgreSQL persistence, and Celery/Redis scheduling."
         },
         "meta": "Python · Multi-agent simulation",
         "tags": {
@@ -839,7 +839,7 @@
         },
         "summary": {
           "zh": "复旦大学新闻网的人物报道，讲述他从强基计划、本科早期科研到主持国家自然科学基金青年学生项目，以及把物理当作一生志业的思考。",
-          "en": "A Fudan News profile following his path from the Strong Foundation Program and early undergraduate research to leading a national student research grant—and treating physics as a lifelong pursuit."
+          "en": "A Fudan News profile follows his path from the Strong Foundation Program and early undergraduate research to leading a national student research grant, highlighting his view of physics as a lifelong pursuit."
         },
         "href": "https://www.fudan.edu.cn/2026/0209/c24a148228/page.htm"
       },
@@ -860,7 +860,7 @@
         },
         "summary": {
           "zh": "一篇毕业生人物报道，回顾他四年的本科时光：挑战高阶课程、在高能理论与 AI 交叉方向开展研究，并入选复旦大学“卓博计划”继续攻读博士学位。",
-          "en": "A profile of his four undergraduate years—stretching himself with advanced courses, exploring the intersection of high-energy theory and AI, and continuing as a Ph.D. student in Fudan's ZhuoBo program."
+          "en": "A profile of his four undergraduate years, tracing how he stretched himself with advanced courses, explored the intersection of high-energy theory and AI, and continued as a Ph.D. student in Fudan's ZhuoBo program."
         },
         "href": "https://www.stuaff.fudan.edu.cn/f1/f4/c53575a782836/page.htm"
       },
