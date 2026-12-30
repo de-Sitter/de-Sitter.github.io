@@ -208,6 +208,25 @@ html[data-lang="en"] .lang-zh { display: none !important; }
 .brand-svg ellipse { stroke: rgba(31, 82, 208, 0.8); }
 .brand-svg .brand-core { fill: var(--blue); stroke: none; }
 .brand-svg .brand-sat { fill: var(--teal); stroke: none; }
+.brand-text {
+  display: flex;
+  align-items: baseline;
+  min-width: 0;
+  white-space: nowrap;
+}
+.brand-sub {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 650;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+}
+.brand-sub::before {
+  content: "·";
+  margin: 0 8px;
+  color: var(--muted);
+  font-weight: 600;
+}
 
 .primary-nav {
   display: flex;
@@ -974,18 +993,6 @@ html[data-lang="zh"] .pub-kind { letter-spacing: 0.08em; }
   font-weight: 600;
   letter-spacing: 0;
 }
-.badge-role {
-  color: #0b6268;
-  background: #e4f2ef;
-  border-color: rgba(14, 125, 134, 0.23);
-}
-.badge-dot {
-  width: 5px;
-  height: 5px;
-  flex: 0 0 auto;
-  border-radius: 50%;
-  background: currentColor;
-}
 .pub-title {
   max-width: 960px;
   color: var(--ink);
@@ -1019,20 +1026,6 @@ html[data-lang="zh"] .pub-kind { letter-spacing: 0.08em; }
 .pub-authors .self {
   color: var(--ink);
   font-weight: 750;
-}
-.pub-authors sup {
-  margin-left: 1px;
-  color: var(--blue-deep);
-  font-size: 0.78em;
-  font-weight: 700;
-  vertical-align: super;
-  line-height: 0;
-}
-.pub-note {
-  margin-top: 3px;
-  color: var(--muted);
-  font-size: 11px;
-  line-height: 1.6;
 }
 .pub-summary {
   max-width: 920px;
@@ -1464,6 +1457,8 @@ html[data-lang="zh"] .contact-main h2 {
 .pub-summary,
 .project-desc,
 .contact-text { text-wrap: pretty; }
+.vision-text,
+.contact-text { text-wrap: balance; }
 .contact-side {
   display: flex;
   flex-direction: column;
@@ -1684,6 +1679,20 @@ html[data-lang="zh"] .contact-main h2 {
 
 @media (max-width: 480px) {
   .hero-actions .btn { flex: 1 1 100%; }
+}
+
+@media (max-width: 560px) {
+  .brand-text {
+    flex-direction: column;
+    align-items: flex-start;
+    line-height: 1.2;
+  }
+  .brand-sub {
+    font-size: 10.5px;
+    font-weight: 650;
+    letter-spacing: 0.015em;
+  }
+  .brand-sub::before { content: none; }
 }
 
 @media (max-width: 430px) {

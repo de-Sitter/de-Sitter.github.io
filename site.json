@@ -49,10 +49,6 @@
     "codeNotPublic": {
       "zh": "代码暂未公开",
       "en": "Code not yet public"
-    },
-    "equalContribution": {
-      "zh": "∗ 共同第一作者",
-      "en": "∗ Equal contribution"
     }
   },
   "nav": [
@@ -96,8 +92,8 @@
       "en": "Theoretical physics · AI for Science"
     },
     "lead": {
-      "zh": "我在复旦大学物理学系攻读博士学位，师从龚新高院士，研究兴趣横跨电子结构、超导与强关联体系、开放量子系统，以及面向物理的机器学习。希望以物理学的结构洞察与人工智能的方法，共同推进 Physics AI 的新范式。",
-      "en": "I am a Ph.D. student in the Department of Physics at Fudan University, advised by Prof. Xin-Gao Gong. My interests span electronic structure, superconductivity and strongly correlated systems, open quantum systems, and machine learning for physics—bringing the structural insight of physics together with AI to explore a new paradigm of Physics AI."
+      "zh": "我在复旦大学物理学系攻读博士学位，师从龚新高院士，研究兴趣横跨电子结构、超导与强关联体系、开放量子系统，以及面向物理的机器学习。希望将物理学的理论与计算方法，与人工智能的应用相结合，共同推进物理学和人工智能领域重大问题的解决，实现 Physics AI 的新范式。",
+      "en": "I am a Ph.D. student in the Department of Physics at Fudan University, advised by Prof. Xin-Gao Gong. My interests span electronic structure, superconductivity and strongly correlated systems, open quantum systems, and machine learning for physics. I hope to combine the theoretical and computational methods of physics with applications of artificial intelligence—advancing solutions to major problems in both physics and AI and realizing a new paradigm of Physics AI."
     },
     "primaryCta": {
       "zh": "探索研究",
@@ -240,13 +236,13 @@
           "en": "Open Quantum Systems"
         },
         "desc": {
-          "zh": "研究周期驱动与耗散量子系统中的非正规动力学、赝谱结构和可观测效应，探索其在量子模拟与量子计算中的可测量预言。",
+          "zh": "研究周期驱动与耗散量子系统中的非正规动力学、伪谱结构和可观测效应，探索其在量子模拟与量子计算中的可测量预言。",
           "en": "Investigating nonnormal dynamics, pseudospectral structure, and observable signatures in periodically driven, dissipative quantum systems, with an eye toward measurable predictions for quantum simulation and computing."
         },
         "tags": {
           "zh": [
             "Floquet 系统",
-            "赝谱",
+            "伪谱",
             "量子动力学"
           ],
           "en": [
@@ -263,8 +259,8 @@
         "en": "Research vision"
       },
       "text": {
-        "zh": "致力于把物理学的结构、对称性与可解释性带进人工智能，也让人工智能成为探索物质世界的新方法。",
-        "en": "I aim to bring physics’ sense of structure, symmetry, and interpretability into artificial intelligence—and to make AI a new way of exploring the material world."
+        "zh": "致力于让人工智能进入真实的物理世界，学习自然界真实的物理规律；同时让人工智能成为连接物理学理论与实验的接口，将实验信息与理论框架深度融合，不断逼近自然的真理。",
+        "en": "I aim to bring artificial intelligence into the real physical world so that it can learn the actual laws of nature—and to make AI an interface between physical theory and experiment, deeply integrating experimental information with theoretical frameworks to move closer to nature’s truth."
       }
     }
   },
@@ -275,8 +271,8 @@
       "en": "Publications"
     },
     "heading": {
-      "zh": "论文与预印本",
-      "en": "Publications & preprints"
+      "zh": "研究论文",
+      "en": "Research papers"
     },
     "lead": {
       "zh": "以下工作涵盖螺旋位错物理、超导涡旋钉扎、开放量子系统与生成式物理模拟。",
@@ -290,20 +286,14 @@
           "zh": "期刊论文",
           "en": "Journal article"
         },
-        "role": {
-          "zh": "共同第一作者",
-          "en": "Co-first author"
-        },
         "title": "Symmetry-adapted analysis of screw dislocations: Electronic structure and carrier recombination mechanisms in GaN",
         "authors": [
           {
-            "name": "Yuncheng Xie",
-            "cofirst": true
+            "name": "Yuncheng Xie"
           },
           {
             "name": "Haozhe Shi",
-            "self": true,
-            "cofirst": true
+            "self": true
           },
           {
             "name": "Menglin Huang"
@@ -348,10 +338,6 @@
         "kind": {
           "zh": "预印本",
           "en": "Preprint"
-        },
-        "role": {
-          "zh": "第一作者",
-          "en": "First author"
         },
         "title": "First-Principles Quantum-Spectral framework for Elementary Vortex Pinning in superconductors",
         "authors": [
@@ -420,8 +406,8 @@
           }
         ],
         "summary": {
-          "zh": "提出分层自回归 Transformer 架构 Nested-GPT，用于模拟多重数可变的部分子簇射历史。它按顺序预测发射并学习终止条件；在大 Nc 极限、领头对数精度下，以间隙分数观测量为基准，生成样本在统计误差内与参考簇射一致。",
-          "en": "Introduces Nested-GPT, a hierarchical autoregressive Transformer that models parton-shower histories with variable multiplicity. Emissions are generated sequentially with a learned termination condition; benchmarked against a fixed-multiplicity flow-matching model on gap-fraction observables, it agrees with the reference shower within statistical uncertainties at leading-logarithmic accuracy in the large-Nc limit."
+          "zh": "提出分层自回归 Transformer 架构 Nested-GPT，用于模拟多重数可变的部分子簇射。该模型按顺序预测发射并学习终止条件；在大 Nc 极限、领头对数精度下，以间隙分数观测量为基准，生成样本在统计误差内与参考簇射一致。",
+          "en": "Introduces Nested-GPT, a hierarchical autoregressive Transformer that models parton-shower histories with variable multiplicity. The model generates emissions sequentially and learns when to terminate; benchmarked against a fixed-multiplicity flow-matching model on gap-fraction observables, it agrees with the reference shower within statistical uncertainties at leading-logarithmic accuracy in the large-Nc limit."
         },
         "topics": {
           "zh": [
@@ -450,20 +436,14 @@
           "zh": "预印本",
           "en": "Preprint"
         },
-        "role": {
-          "zh": "共同第一作者",
-          "en": "Co-first author"
-        },
         "title": "Asymptotic Pseudospectra in Dissipative Floquet Quantum Systems: Geometric Structures and Observable Dynamics",
         "authors": [
           {
-            "name": "Yuncheng Xie",
-            "cofirst": true
+            "name": "Yuncheng Xie"
           },
           {
             "name": "Haozhe Shi",
-            "self": true,
-            "cofirst": true
+            "self": true
           },
           {
             "name": "Zhuocheng Ma"
@@ -476,14 +456,14 @@
           }
         ],
         "summary": {
-          "zh": "针对周期驱动开放量子系统中的非正规动力学，按赝谱残差的渐近标度将单位圆盘划分为指数、代数与有界精度区域，揭示其整体几何结构；并在耗散位移链与手性 XY 模型中，说明该结构如何体现在自旋波观测量中，以及如何导致两种关联信号的保持顺序发生交换。",
+          "zh": "针对周期驱动开放量子系统中的非正规动力学，按伪谱残差的渐近标度将单位圆盘划分为指数、代数与有界精度区域，揭示其整体几何结构；并在耗散位移链与手性 XY 模型中，说明该结构如何体现在自旋波观测量中，以及如何导致两种关联信号的保持顺序发生交换。",
           "en": "Addressing nonnormality in periodically driven open quantum systems, this work classifies the unit disk into exponential, algebraic, and bounded-accuracy domains from the asymptotic scaling of pseudospectral residuals. Two solvable models show how the resulting geometry is probed by spin-wave observables and can reverse the retention order of two correlation signals."
         },
         "topics": {
           "zh": [
             "开放量子系统",
             "Floquet 系统",
-            "赝谱"
+            "伪谱"
           ],
           "en": [
             "Open quantum systems",
@@ -831,12 +811,12 @@
       "en": "Get in touch"
     },
     "heading": {
-      "zh": "欢迎交流。",
-      "en": "Let’s talk."
+      "zh": "欢迎交流！",
+      "en": "Let’s talk!"
     },
     "text": {
-      "zh": "无论是研究合作、学术讨论，还是关于 Physics × AI 的想法，都欢迎写信给我。",
-      "en": "Whether it is a research collaboration, an academic question, or an idea about Physics × AI, I would be glad to hear from you."
+      "zh": "无论是研究合作、学术讨论，还是关于 Physics × AI 的想法，都欢迎向我发送邮件！",
+      "en": "Whether it is a research collaboration, an academic question, or an idea about Physics × AI, feel free to send me an email!"
     },
     "email": "haozheshi869@gmail.com",
     "place": {

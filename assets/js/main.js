@@ -28,12 +28,12 @@
     if (supported.indexOf(query) !== -1) return query;
     var saved = storageGet("site-language");
     if (supported.indexOf(saved) !== -1) return saved;
-    return root.dataset.lang === "en" ? "en" : "zh";
+    return root.dataset.lang === "zh" ? "zh" : "en";
   }
 
   function setLanguage(lang, options) {
     options = options || {};
-    if (supported.indexOf(lang) === -1) lang = "zh";
+    if (supported.indexOf(lang) === -1) lang = "en";
     root.dataset.lang = lang;
     root.lang = lang === "zh" ? "zh-CN" : "en";
 

@@ -120,22 +120,26 @@ def build_header() -> str:
         f'<a href="#{item["id"]}" data-nav="{item["id"]}">{lang_tag(item)}</a>'
         for item in DATA["nav"]
     )
-    name = {"zh": "施昊哲", "en": "Haozhe Shi"}
+    brand_name = {"zh": "施昊哲", "en": "Haozhe Shi"}
+    brand_sub = {"zh": "个人主页", "en": "Personal Homepage"}
     return f'''
 <a class="skip-link" href="#main">{lang_tag(UI["skip"])}</a>
 <header class="site-header" id="site-header">
   <div class="container header-inner">
     <a class="brand" href="#top">
       {brand_mark()}
-      <span class="brand-text">{lang_tag(name)}</span>
+      <span class="brand-text">
+        <span class="brand-name">{lang_tag(brand_name)}</span>
+        <span class="brand-sub">{lang_tag(brand_sub)}</span>
+      </span>
     </a>
     <nav class="primary-nav" id="primary-nav" {aria_i18n(UI["navLabel"])}>
       {nav}
     </nav>
     <div class="header-actions">
       <div class="lang-toggle" role="group" {aria_i18n(UI["languageGroup"])}>
-        <button type="button" data-set-lang="zh" aria-label="中文" aria-pressed="true">中</button>
-        <button type="button" data-set-lang="en" aria-label="English" aria-pressed="false">EN</button>
+        <button type="button" data-set-lang="zh" aria-label="中文" aria-pressed="false">中</button>
+        <button type="button" data-set-lang="en" aria-label="English" aria-pressed="true">EN</button>
       </div>
       <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" {aria_i18n(UI["menuLabel"])}>
         <span class="menu-icon menu-open">{icon("menu")}</span>
@@ -282,8 +286,7 @@ def build_authors(authors: list[dict]) -> str:
     parts = []
     for author in authors:
         cls = ' class="self"' if author.get("self") else ""
-        star = '<sup aria-hidden="true">*</sup>' if author.get("cofirst") else ""
-        parts.append(f'<span{cls}>{esc(author["name"])}{star}</span>')
+        parts.append(f'<span{cls}>{esc(author["name"])}</span>')
     return ", ".join(parts)
 
 
@@ -296,9 +299,6 @@ def build_publications() -> str:
             title = f'<a href="{esc(first_href)}" {external_attrs()}>{esc(pub["title"])}{new_tab_hint()}</a>'
         else:
             title = esc(pub["title"])
-        role = f'<span class="badge badge-role"><span class="badge-dot" aria-hidden="true"></span>{lang_tag(pub["role"])}</span>' if pub.get("role") else ""
-        has_cofirst = any(a.get("cofirst") for a in pub["authors"])
-        note = f'<p class="pub-note">{lang_tag(UI["equalContribution"])}</p>' if has_cofirst else ""
         links = "".join(
             f'<a class="pub-link" href="{esc(link["href"])}" {external_attrs()}>{icon(link["icon"])}<span>{esc(link["label"])}</span>{new_tab_hint()}</a>'
             for link in pub["links"]
@@ -312,11 +312,9 @@ def build_publications() -> str:
   <div class="pub-body">
     <div class="pub-badges">
       <span class="badge badge-venue">{icon("file-text")}{esc(pub["venue"])}</span>
-      {role}
     </div>
     <h3 class="pub-title">{title}</h3>
     <p class="pub-authors">{build_authors(pub["authors"])}</p>
-    {note}
     <p class="pub-summary">{lang_tag(pub["summary"])}</p>
     <div class="pub-foot">
       {lang_list(pub["topics"], "pub-topics")}
@@ -522,17 +520,17 @@ def build_page() -> str:
     early_lang = (
         "<script>(function(){try{var p=new URLSearchParams(location.search).get('lang'),"
         "s=localStorage.getItem('site-language'),l=(p==='en'||p==='zh')?p:"
-        "(s==='en'||s==='zh')?s:'zh';if(l==='en'){document.documentElement.dataset.lang='en';"
-        "document.documentElement.lang='en';}}catch(e){}})();</script>"
+        "(s==='en'||s==='zh')?s:'en';if(l==='zh'){document.documentElement.dataset.lang='zh';"
+        "document.documentElement.lang='zh-CN';}}catch(e){}})();</script>"
     )
     return f'''<!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh">
+<html lang="en" data-lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {early_lang}
-  <title>{esc(meta["title"]["zh"])}</title>
-  <meta name="description" content="{esc(meta["description"]["zh"])}" id="meta-description">
+  <title>{esc(meta["title"]["en"])}</title>
+  <meta name="description" content="{esc(meta["description"]["en"])}" id="meta-description">
   <meta name="author" content="Haozhe Shi">
   <meta name="theme-color" content="#f4f1e8">
   <meta name="color-scheme" content="light">
@@ -547,7 +545,7 @@ def build_page() -> str:
   <meta property="og:image" content="{esc(meta["siteUrl"])}assets/img/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:locale" content="zh_CN" id="og-locale">
+  <meta property="og:locale" content="en_US" id="og-locale">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{esc(meta["ogTitle"])}">
   <meta name="twitter:description" content="{esc(meta["ogDescription"])}">
