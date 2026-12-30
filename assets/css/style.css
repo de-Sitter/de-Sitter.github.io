@@ -1881,6 +1881,66 @@ html[data-lang="zh"] .contact-main h2 {
   .figure-stage:hover .electron-spin { animation-play-state: paused; }
 }
 
+/* Compact orbit for narrower two-column layouts (about 1024px windows and
+   tablets). The atom gets slightly smaller and English labels wrap when
+   needed, so all four labels can keep circling without covering the image. */
+@container orbit (min-width: 350px) and (max-width: 451.98px) {
+  .orbit-stage { aspect-ratio: 1.1 / 1; }
+  .avatar-ring {
+    z-index: 3;
+    width: 36%;
+    box-shadow:
+      0 0 0 8px rgba(251, 249, 244, 0.28),
+      0 18px 34px rgba(15, 32, 70, 0.26);
+  }
+  .electron-layer {
+    position: absolute;
+    inset: 0;
+    display: block;
+    margin: 0;
+    pointer-events: none;
+    transform-origin: 50% 50%;
+    animation: orbit-spin 46s linear infinite;
+  }
+  .electron {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    transform: rotate(var(--angle)) translateX(33.5cqw);
+  }
+  .electron-spin {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    transform-origin: 0 0;
+    animation: orbit-spin-reverse 46s linear infinite;
+  }
+  .figure-chip {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 102px;
+    max-width: 102px;
+    justify-content: center;
+    gap: 3px;
+    padding: 3px 5px;
+    background: rgba(251, 249, 244, 0.97);
+    box-shadow: 0 5px 14px rgba(19, 33, 61, 0.11);
+    font-size: 9px;
+    line-height: 1.35;
+    text-align: center;
+    white-space: normal;
+    transform: translate(-50%, -50%) rotate(calc(-1 * var(--angle)));
+  }
+  .chip-dot { width: 3.5px; height: 3.5px; }
+  .figure-stage:hover .electron-layer,
+  .figure-stage:hover .electron-spin { animation-play-state: paused; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after {
